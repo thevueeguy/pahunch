@@ -59,7 +59,7 @@ export default function Leaderboard({ rows, categories }: Props) {
                     </>
                   ) : (
                     <td colSpan={4} className="muted">
-                      {r.result ? "Could not be scanned in the latest run (the site blocked or failed to load in our test browser). Not ranked." : "Not scanned yet."}
+                      {r.result ? "Could not be scanned in the latest run (the site blocked our automated test browser or failed to load). Not ranked." : "Not scanned yet."}
                     </td>
                   )}
                 </tr>

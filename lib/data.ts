@@ -43,7 +43,7 @@ export type Row = Entity & { result?: Result; rank?: number };
 
 type Scan = {
   scannedAt: string | null;
-  tool: { axeCore: string; playwright: string; browser: string; device: string; tags: string[] } | null;
+  tool: { axeCore: string; playwright: string; browser: string; device: string; tags: string[]; location?: string } | null;
   results: Result[];
 };
 

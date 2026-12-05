@@ -21,7 +21,7 @@
     { "slug": "nse", "name": "National Stock Exchange (NSE)", "category": "mii", "url": "https://www.nseindia.com/" },
     { "slug": "bse", "name": "BSE", "category": "mii", "url": "https://www.bseindia.com/" },
     { "slug": "mcx", "name": "Multi Commodity Exchange (MCX)", "category": "mii", "url": "https://www.mcxindia.com/" },
-    { "slug": "nsdl", "name": "NSDL", "category": "mii", "url": "https://nsdl.co.in/" },
+    { "slug": "nsdl", "name": "NSDL", "category": "mii", "url": "https://www.nsdl.co.in/" },
     { "slug": "cdsl", "name": "CDSL", "category": "mii", "url": "https://www.cdslindia.com/" },
     { "slug": "sbi-mf", "name": "SBI Mutual Fund", "category": "amc", "url": "https://www.sbimf.com/" },
     { "slug": "icici-pru-mf", "name": "ICICI Prudential Mutual Fund", "category": "amc", "url": "https://www.icicipruamc.com/" },

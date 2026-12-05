@@ -40,7 +40,8 @@ export default function MethodologyPage() {
       </ol>
       {tool && (
         <p className="muted">
-          Latest run: {formatDate(scanInfo.scannedAt)} with axe-core {tool.axeCore} and Playwright {tool.playwright}.
+          Latest run: {formatDate(scanInfo.scannedAt)} with axe-core {tool.axeCore} and Playwright {tool.playwright}
+          {tool.location ? `, from ${tool.location}` : ""}.
         </p>
       )}
 
@@ -62,6 +63,10 @@ export default function MethodologyPage() {
         </li>
         <li>A home page is one page. Account opening, login and KYC journeys matter more to users and are planned next.</li>
         <li>Results are a snapshot. Sites change, and a scan can be affected by A/B tests, pop-ups or regional content.</li>
+        <li>
+          Some sites block automated browsers, or visitors from outside India. Weekly scans run on GitHub&rsquo;s servers, so these sites can show as
+          &ldquo;could not be scanned&rdquo;. A run that reaches far fewer sites than the published one is saved but not published.
+        </li>
       </ul>
 
       <h2>Language used on this site</h2>

@@ -27,6 +27,7 @@ const SETTLE_MS = 4_000;
 const BLOCK_TITLE = /access denied|attention required|just a moment|forbidden|captcha|request rejected|blocked|not acceptable|error 40\d|error 50\d/i;
 
 const args = process.argv.slice(2);
+const LOCATION = process.env.SCAN_LOCATION || "Local machine";
 const only = args.includes("--only") ? args[args.indexOf("--only") + 1] : null;
 const adhocUrl = args.includes("--url") ? args[args.indexOf("--url") + 1] : null;
 
@@ -51,7 +52,8 @@ function trim(str, max) {
 }
 
 async function scanUrl(browser, url) {
-  const context = await browser.newContext({ ...DEVICE, locale: "en-IN", timezoneId: "Asia/Kolkata" });
+  // bypassCSP lets the axe-core script run on pages whose Content Security Policy blocks injected scripts.
+  const context = await browser.newContext({ ...DEVICE, locale: "en-IN", timezoneId: "Asia/Kolkata", bypassCSP: true });
   const page = await context.newPage();
   const started = Date.now();
   const result = { requestedUrl: url, scannedAt: new Date().toISOString() };
@@ -171,10 +173,16 @@ async function main() {
     if (!list.length) throw new Error(`No entity with slug "${only}"`);
 
     const results = await pool(list, CONCURRENCY, async (e) => {
-      process.stdout.write(`scanning ${e.slug} … `);
-      const r = await scanUrl(browser, e.url);
+      let r = await scanUrl(browser, e.url);
+      if (r.status === "error") {
+        // One retry for network hiccups.
+        await new Promise((res) => setTimeout(res, 5_000));
+        r = await scanUrl(browser, e.url);
+      }
       const s = summarise(r);
-      console.log(s.status === "ok" ? `${s.rulesFailed} rules, ${s.elementsAffected} elements` : `${r.status}: ${r.note || ""}`);
+      console.log(
+        `${e.slug}: ` + (s.status === "ok" ? `${s.rulesFailed} checks failed, ${s.elementsAffected} elements` : `${r.status} (${r.note || ""})`)
+      );
       return { slug: e.slug, ...r, summary: s };
     });
 
@@ -185,21 +193,33 @@ async function main() {
 
     const scan = {
       scannedAt: new Date().toISOString(),
-      tool: { axeCore: AXE_VERSION, playwright: PLAYWRIGHT_VERSION, browser: "Chromium", device: "Pixel 7 (mobile)", tags: TAGS },
+      tool: {
+        axeCore: AXE_VERSION,
+        playwright: PLAYWRIGHT_VERSION,
+        browser: "Chromium",
+        device: "Pixel 7 (mobile)",
+        tags: TAGS,
+        location: LOCATION,
+      },
       results,
     };
     const day = scan.scannedAt.slice(0, 10);
     const ok = results.filter((r) => r.status === "ok").length;
     await mkdir(path.join(DATA, "history"), { recursive: true });
-    // A run where many sites block the test browser (common from overseas CI machines)
-    // is kept for the record but does not replace the published results.
-    const complete = ok / results.length >= 0.8 || args.includes("--force");
+    // A run that reaches far fewer sites than the published one (common when sites block
+    // overseas CI machines) is kept for the record but does not replace the published results.
+    let prevOk = 0;
+    try {
+      const prev = JSON.parse(await readFile(path.join(DATA, "latest.json"), "utf8"));
+      prevOk = (prev.results || []).filter((r) => r.status === "ok").length;
+    } catch {}
+    const complete = args.includes("--force") || (prevOk === 0 ? ok > 0 : ok >= Math.ceil(prevOk * 0.8));
     const historyFile = complete ? `${day}.json` : `${day}-partial.json`;
     await writeFile(path.join(DATA, "history", historyFile), JSON.stringify(scan, null, 2));
     if (complete) await writeFile(path.join(DATA, "latest.json"), JSON.stringify(scan, null, 2));
     console.log(
       `\nDone: ${ok}/${results.length} scanned. Saved data/history/${historyFile}` +
-        (complete ? " and updated data/latest.json." : ". Fewer than 80% scanned, so data/latest.json was left unchanged.")
+        (complete ? " and updated data/latest.json." : `. Previous run reached ${prevOk} sites, so data/latest.json was left unchanged.`)
     );
   } finally {
     await browser.close();

@@ -22,6 +22,8 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       - run: npm run scan
+        env:
+          SCAN_LOCATION: GitHub-hosted runner (outside India)
       - name: Commit results
         run: |
           git config user.name "pahunch-bot"

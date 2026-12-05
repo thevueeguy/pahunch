@@ -44,8 +44,8 @@ export default async function PlatformPage({ params }: { params: Promise<{ slug:
       {r && !ok && (
         <div className="callout">
           <p>
-            <strong>Could not be scanned in the latest run.</strong> The page blocked our test browser or failed to load, so it is not ranked. This says
-            nothing about its accessibility.
+            <strong>Could not be scanned in the latest run.</strong> The page blocked our automated test browser (some sites block automated visits or visits
+            from outside India) or failed to load, so it is not ranked. This says nothing about its accessibility.
           </p>
           {r.note && <p className="small muted">{r.note}</p>}
         </div>
@@ -102,6 +102,12 @@ export default async function PlatformPage({ params }: { params: Promise<{ slug:
                 <dd>
                   axe-core {scanInfo.tool.axeCore}, Playwright {scanInfo.tool.playwright}, {scanInfo.tool.browser}, {scanInfo.tool.device}
                 </dd>
+                {scanInfo.tool.location && (
+                  <>
+                    <dt>Scanned from</dt>
+                    <dd>{scanInfo.tool.location}</dd>
+                  </>
+                )}
               </>
             )}
             {ok && (

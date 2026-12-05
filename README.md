@@ -34,7 +34,7 @@ npm run build                        # static export to out/
 
 - Automated tools find only part of all accessibility problems ([Deque's study](https://www.deque.com/automated-accessibility-testing-coverage/) puts axe at about 57% of issues by volume). A low count is not proof of accessibility, and nothing here is a judgement of legal compliance.
 - Pages that block the test browser are marked "could not be scanned" and are not ranked.
-- A run where fewer than 80% of sites can be scanned is saved to `data/history/*-partial.json` but does not replace the published results.
+- A run that reaches fewer than 80% as many sites as the published one is saved to `data/history/*-partial.json` but does not replace the published results.
 - Ranking: fewest failed checks, then fewest critical or serious elements, then fewest affected elements. No composite score.
 
 Full methodology: `/methodology` on the site.
