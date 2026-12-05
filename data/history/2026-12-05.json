@@ -1,0 +1,2813 @@
+{
+  "scannedAt": "2026-12-05T16:07:30.759Z",
+  "tool": {
+    "axeCore": "4.14.1",
+    "playwright": "1.65.2",
+    "browser": "Chromium",
+    "device": "Pixel 7 (mobile)",
+    "tags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21a",
+      "wcag21aa"
+    ],
+    "location": "GitHub-hosted runner (outside India)"
+  },
+  "results": [
+    {
+      "slug": "zerodha",
+      "requestedUrl": "https://zerodha.com/",
+      "scannedAt": "2026-12-05T16:05:53.841Z",
+      "httpStatus": 200,
+      "finalUrl": "https://zerodha.com/",
+      "title": "Zerodha: Online brokerage platform for stock trading & investing",
+      "elementCount": 405,
+      "accessibilityLink": false,
+      "status": "ok",
+      "passes": 24,
+      "incomplete": 0,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "criteria": [
+            "1.4.3"
+          ],
+          "level": "AA",
+          "count": 39,
+          "examples": [
+            {
+              "target": "#acop_link",
+              "html": "<a href=\"/open-account\" class=\"button\" id=\"acop_link\">Sign up for free</a>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 4.13 (foreground color: #ffffff, background color: #387ed1, font size: 14.4pt (19.2px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "a[href$=\"philosophy\"]",
+              "html": "<a href=\"/about/philosophy\">Our philosophies.</a>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 4.13 (foreground color: #387ed1, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".why-us-section:nth-child(5) > p > a[target=\"_blank\"]:nth-child(1)",
+              "html": "<a href=\"https://support.zerodha.com/category/trading-and-markets/kite-features/nudges/articles/what-is-nudge\" target=\"_blank\">Nudge</a>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 4.13 (foreground color: #387ed1, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".why-us-section:nth-child(5) > p > a[target=\"_blank\"]:nth-child(2)",
+              "html": "<a href=\"https://support.zerodha.com/category/console/profile/killswitch/articles/what-is-the-kill-switch\" target=\"_blank\">Kill Switch</a>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 4.13 (foreground color: #387ed1, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "li:nth-child(1) > a[href$=\"products\"]",
+              "html": "<a href=\"/products\">Explore our products<i class=\"icon-arrow-right\"></i></a>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 4.13 (foreground color: #387ed1, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "durationMs": 6972,
+      "summary": {
+        "status": "ok",
+        "rulesFailed": 1,
+        "elementsAffected": 39,
+        "criticalOrSerious": 39,
+        "bySeverity": {
+          "critical": 0,
+          "serious": 39,
+          "moderate": 0,
+          "minor": 0
+        },
+        "criteriaFailed": [
+          "1.4.3"
+        ]
+      }
+    },
+    {
+      "slug": "groww",
+      "requestedUrl": "https://groww.in/",
+      "scannedAt": "2026-12-05T16:05:53.841Z",
+      "httpStatus": 200,
+      "finalUrl": "https://groww.in/",
+      "title": "Groww - Online Demat, Trading and Direct Mutual Fund Investment in India",
+      "elementCount": 4180,
+      "accessibilityLink": false,
+      "status": "ok",
+      "passes": 20,
+      "incomplete": 1,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "criteria": [
+            "1.4.3"
+          ],
+          "level": "AA",
+          "count": 75,
+          "examples": [
+            {
+              "target": ".homeHero_getStartedBtn__A6Qp3",
+              "html": "<a class=\"backgroundAccent contentOnColour headingSmall cur-po center-align homeHero_getStartedBtn__A6Qp3 homeHero_fadeIn__OJs_R\" href=\"/login\">Get started</a>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.66 (foreground color: #ffffff, background color: #04b488, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".IndiasNoOneBroker_textPart__k7Css > span:nth-child(1)",
+              "html": "<span>India's #1</span>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 1.92 (foreground color: #babbbc, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".IndiasNoOneBroker_textPart__k7Css > span:nth-child(2)",
+              "html": "<span>Investing Platform</span>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 1.92 (foreground color: #babbbc, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".IndiasNoOneBroker_textHere__6k7XK",
+              "html": "<div class=\"IndiasNoOneBroker_textHere__6k7XK center-align pos-rel bodySmall backgroundPrimary contentTertiary\">Trusted by 2 Cr+ active investors</div>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 1.92 (foreground color: #babbbc, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".mfSection_description__M0G0n",
+              "html": "<div class=\"contentTertiary headingBase center-align mfSection_description__M0G0n\">Invest in Direct Mutual Funds</div>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 1.92 (foreground color: #babbbc, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "criteria": [
+            "2.5.3"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": ".footer_contactWrapper__EP4hN > div:nth-child(1) > a[aria-label=\"Social Media Links\"][target=\"_blank\"]",
+              "html": "<a class=\"\" target=\"_blank\" aria-label=\"Social Media Links\" href=\"/help/my-account/searchable/how-to-call-groww-customer-care\"><span class=\"footer_contactUs__mCtw3 contentPrimary bodyLarge\">Contact Us</span></a>",
+              "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
+            }
+          ]
+        },
+        {
+          "id": "meta-viewport",
+          "impact": "moderate",
+          "help": "Zooming and scaling must not be disabled",
+          "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+          "criteria": [
+            "1.4.4"
+          ],
+          "level": "AA",
+          "count": 1,
+          "examples": [
+            {
+              "target": "meta[name=\"viewport\"]:nth-child(28)",
+              "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no\">",
+              "summary": "Fix any of the following: maximum-scale=1 on <meta> tag disables zooming on mobile devices"
+            }
+          ]
+        }
+      ],
+      "durationMs": 8552,
+      "summary": {
+        "status": "ok",
+        "rulesFailed": 3,
+        "elementsAffected": 77,
+        "criticalOrSerious": 76,
+        "bySeverity": {
+          "critical": 0,
+          "serious": 76,
+          "moderate": 1,
+          "minor": 0
+        },
+        "criteriaFailed": [
+          "1.4.3",
+          "1.4.4",
+          "2.5.3"
+        ]
+      }
+    },
+    {
+      "slug": "angel-one",
+      "requestedUrl": "https://www.angelone.in/",
+      "scannedAt": "2026-12-05T16:05:53.837Z",
+      "httpStatus": 200,
+      "finalUrl": "https://www.angelone.in/",
+      "title": "Online Trading & Stock Broking in India | Angel One",
+      "elementCount": 1991,
+      "accessibilityLink": false,
+      "status": "ok",
+      "passes": 30,
+      "incomplete": 1,
+      "violations": [],
+      "durationMs": 13568,
+      "summary": {
+        "status": "ok",
+        "rulesFailed": 0,
+        "elementsAffected": 0,
+        "criticalOrSerious": 0,
+        "bySeverity": {
+          "critical": 0,
+          "serious": 0,
+          "moderate": 0,
+          "minor": 0
+        },
+        "criteriaFailed": []
+      }
+    },
+    {
+      "slug": "upstox",
+      "requestedUrl": "https://upstox.com/",
+      "scannedAt": "2026-12-05T16:06:00.885Z",
+      "httpStatus": 200,
+      "finalUrl": "https://upstox.com/",
+      "title": "Trade & Invest: Online Share Market Trading App in India | Upstox",
+      "elementCount": 2376,
+      "accessibilityLink": false,
+      "status": "ok",
+      "passes": 29,
+      "incomplete": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "criteria": [
+            "1.4.3"
+          ],
+          "level": "AA",
+          "count": 4,
+          "examples": [
+            {
+              "target": "#upstox-for-investors > .desktop-sm\\:hidden > .pb-\\[20px\\].justify-between.flex > .opacity-50.focus-visible\\:outline.focus-visible\\:outline-2:nth-child(1) > .pb-3",
+              "html": "<h2 class=\"text-black pb-3 text-center text-lg font-semibold not-italic leading-[26.5px] tracking-[-0.18px] heading-h2\">Investment Ideas</h2>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "#upstox-for-investors > .desktop-sm\\:hidden > .pb-\\[20px\\].justify-between.flex > .opacity-50.focus-visible\\:outline.focus-visible\\:outline-2:nth-child(3) > .pb-3",
+              "html": "<h2 class=\"text-black pb-3 text-center text-lg font-semibold not-italic leading-[26.5px] tracking-[-0.18px] heading-h2\">Order Placement</h2>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "#upstox-for-traders > .desktop-sm\\:hidden > .pb-\\[20px\\].justify-between.flex > .opacity-50.focus-visible\\:outline.focus-visible\\:outline-2:nth-child(1) > .pb-3",
+              "html": "<h2 class=\"text-black pb-3 text-center text-lg font-semibold not-italic leading-[26.5px] tracking-[-0.18px] heading-h2\">Powerful Charting</h2>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "#upstox-for-traders > .desktop-sm\\:hidden > .pb-\\[20px\\].justify-between.flex > .opacity-50.focus-visible\\:outline.focus-visible\\:outline-2:nth-child(3) > .pb-3",
+              "html": "<h2 class=\"text-black pb-3 text-center text-lg font-semibold not-italic leading-[26.5px] tracking-[-0.18px] heading-h2\">Powerful Execution</h2>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "help": "Links must be distinguishable without relying on color",
+          "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+          "criteria": [
+            "1.4.1"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": ".md\\:underline",
+              "html": "<a href=\"https://upstox.com/terms-of-use-and-privacy-policy/\" class=\"text-[#61399F] md:underline md:hover:no-underline\">T&amp;C and Privacy policy</a>",
+              "summary": "Fix any of the following: The link has insufficient color contrast of 1.4:1 with the surrounding text. (Minimum contrast is 3:1, link text: #61399f, surrounding text: #666666) The link has no styling (such as underline) to distinguish it from the surrounding text"
+            }
+          ]
+        }
+      ],
+      "durationMs": 6842,
+      "summary": {
+        "status": "ok",
+        "rulesFailed": 2,
+        "elementsAffected": 5,
+        "criticalOrSerious": 5,
+        "bySeverity": {
+          "critical": 0,
+          "serious": 5,
+          "moderate": 0,
+          "minor": 0
+        },
+        "criteriaFailed": [
+          "1.4.1",
+          "1.4.3"
+        ]
+      }
+    },
+    {
+      "slug": "icici-direct",
+      "requestedUrl": "https://www.icicidirect.com/",
+      "scannedAt": "2026-12-05T16:06:02.463Z",
+      "httpStatus": 200,
+      "finalUrl": "https://www.icicidirect.com/",
+      "title": "ICICI Direct - Online Share Trading in India At Low Brokerage",
+      "elementCount": 1853,
+      "accessibilityLink": true,
+      "status": "ok",
+      "passes": 29,
+      "incomplete": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "criteria": [
+            "1.4.3"
+          ],
+          "level": "AA",
+          "count": 113,
+          "examples": [
+            {
+              "target": ".CHGPER_NIFTY_50",
+              "html": "<div class=\"changeInPer positive fs-12 lh-sm CHGPER_NIFTY_50\" aria-live=\"polite\" aria-label=\"Nifty 50 change percentage\">0.20% <span class=\"upDown_icon d-inline-block ms-1\" role=\"img\" aria-label=\"up\"></span></div>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.22 (foreground color: #269c32, background color: #fdf1ec, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".fs-md-20.fs-16.mb-0",
+              "html": "<p class=\"fs-16 fs-md-20 mb-0\">Everything you need to invest with confidence, all in one simple platform.</p>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 4.1 (foreground color: #767676, background color: #fdf1ec, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "#mediumterm-tab",
+              "html": "<button class=\"nav-link fs-14 round...\" id=\"mediumterm-tab\" data-bs-toggle=\"pill\" data-bs-target=\"#pills-mediumterm\" type=\"button\" role=\"tab\" aria-controls=\"pills-mediumterm\" aria-selected=\"false\" onclick=\"TrackCustomEvent('Po...\" tabindex=…",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.81 (foreground color: #ffffff, background color: #e3530f, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "#slick-slide10 > .card.custom-shadow.border-0 > .card-body.p-md-4.p-3 > .justify-content-between.mb-3.d-flex > .badge-group > .badge.fw-600.bg-orange-light:nth-child(1)",
+              "html": "<span class=\"badge bg-orange-light color-orange fs-12 fw-600\">MTF</span>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.44 (foreground color: #e3530f, background color: #fdf1ec, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "#slick-slide10 > .card.custom-shadow.border-0 > .card-body.p-md-4.p-3 > .justify-content-between.mb-3.d-flex > .badge-group > .badge.fw-600.bg-orange-light:nth-child(2)",
+              "html": "<span class=\"badge bg-orange-light color-orange fs-12 fw-600\">CASH</span>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.44 (foreground color: #e3530f, background color: #fdf1ec, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "image-alt",
+          "impact": "critical",
+          "help": "Images must have alternative text",
+          "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+          "criteria": [
+            "1.1.1"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": ".mobile_banner",
+              "html": "<img class=\"mobile_banner\" src=\"https://mailcontent.icicidirect.com/mailcontent/011226Integris-Medtech-Limited-IPO-Responsive-Banner-details.png\">",
+              "summary": "Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "help": "Links must have discernible text",
+          "description": "Ensure links have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+          "criteria": [
+            "2.4.4",
+            "4.1.2"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": ".New_targetBanner > a",
+              "html": "<a href=\"https://secure.icicidirect.com/trading/ipo/placeorder\">",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            }
+          ]
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "help": "Scrollable region must have keyboard access",
+          "description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+          "criteria": [
+            "2.1.1",
+            "2.1.3"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": "#horizontal-scroller",
+              "html": "<div id=\"horizontal-scroller\" class=\"row gx-md-32 pb-40 horizontal-scroller m-0\">",
+              "summary": "Fix any of the following: Element should have focusable content Element should be focusable"
+            }
+          ]
+        }
+      ],
+      "durationMs": 9665,
+      "summary": {
+        "status": "ok",
+        "rulesFailed": 4,
+        "elementsAffected": 116,
+        "criticalOrSerious": 116,
+        "bySeverity": {
+          "critical": 1,
+          "serious": 115,
+          "moderate": 0,
+          "minor": 0
+        },
+        "criteriaFailed": [
+          "1.1.1",
+          "1.4.3",
+          "2.1.1",
+          "2.1.3",
+          "2.4.4",
+          "4.1.2"
+        ]
+      }
+    },
+    {
+      "slug": "hdfc-securities",
+      "requestedUrl": "https://www.hdfcsec.com/",
+      "scannedAt": "2026-12-05T16:06:07.499Z",
+      "httpStatus": 200,
+      "finalUrl": "https://www.hdfcsec.com/",
+      "title": "Open Trading Account Online & Invest in Stock, MF, IPO & More with HDFC Securities",
+      "elementCount": 1118,
+      "accessibilityLink": false,
+      "status": "ok",
+      "passes": 27,
+      "incomplete": 3,
+      "violations": [
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "help": "Buttons must have discernible text",
+          "description": "Ensure buttons have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+          "criteria": [
+            "4.1.2"
+          ],
+          "level": "A",
+          "count": 9,
+          "examples": [
+            {
+              "target": ".active",
+              "html": "<button class=\"hnd-dot active\" data-slide=\"0\"></button>",
+              "summary": "Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> Element's defaul…"
+            },
+            {
+              "target": "button[data-slide=\"1\"]",
+              "html": "<button class=\"hnd-dot\" data-slide=\"1\"></button>",
+              "summary": "Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> Element's defaul…"
+            },
+            {
+              "target": "button[data-slide=\"2\"]",
+              "html": "<button class=\"hnd-dot\" data-slide=\"2\"></button>",
+              "summary": "Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> Element's defaul…"
+            },
+            {
+              "target": "button[data-slide=\"3\"]",
+              "html": "<button class=\"hnd-dot\" data-slide=\"3\"></button>",
+              "summary": "Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> Element's defaul…"
+            },
+            {
+              "target": "button[data-slide=\"4\"]",
+              "html": "<button class=\"hnd-dot\" data-slide=\"4\"></button>",
+              "summary": "Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> Element's defaul…"
+            }
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "criteria": [
+            "1.4.3"
+          ],
+          "level": "AA",
+          "count": 4,
+          "examples": [
+            {
+              "target": ".fcard:nth-child(1) > .fcard-desc",
+              "html": "<div class=\"fcard-desc\"> Learn to identify unsolicited tips, fake SEBI officials, and pump-and-dump schemes before they reach your portfolio. </div>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.81 (foreground color: #747680, background color: #e7ebff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".fcard:nth-child(2) > .fcard-desc",
+              "html": "<div class=\"fcard-desc\"> Two-factor authentication, login alerts, and best practices to keep your investments locked down. </div>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.81 (foreground color: #747680, background color: #e7ebff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".fcard:nth-child(3) > .fcard-desc",
+              "html": "<div class=\"fcard-desc\"> HDFC Securities will never ask for your password or OTP. Know the warning signs of phishing and impersonation. </div>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.81 (foreground color: #747680, background color: #e7ebff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".fcard:nth-child(4) > .fcard-desc",
+              "html": "<div class=\"fcard-desc\"> Join millions of investors building a safer financial ecosystem. Report fraud. Stay informed. Stay protected. </div>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.81 (foreground color: #747680, background color: #e7ebff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "durationMs": 6879,
+      "summary": {
+        "status": "ok",
+        "rulesFailed": 2,
+        "elementsAffected": 13,
+        "criticalOrSerious": 13,
+        "bySeverity": {
+          "critical": 9,
+          "serious": 4,
+          "moderate": 0,
+          "minor": 0
+        },
+        "criteriaFailed": [
+          "1.4.3",
+          "4.1.2"
+        ]
+      }
+    },
+    {
+      "slug": "kotak-securities",
+      "requestedUrl": "https://www.kotaksecurities.com/",
+      "scannedAt": "2026-12-05T16:06:07.767Z",
+      "httpStatus": 200,
+      "finalUrl": "https://www.kotakneo.com/",
+      "title": "Online Stock Trading & Investment Platform - Kotak Neo",
+      "elementCount": 3111,
+      "accessibilityLink": true,
+      "status": "ok",
+      "passes": 33,
+      "incomplete": 4,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "criteria": [
+            "1.4.3"
+          ],
+          "level": "AA",
+          "count": 13,
+          "examples": [
+            {
+              "target": ".slick-center.slick-current[data-index=\"0\"] > div > .md\\:px-3.lg\\:px-4.px-2 > .h-full > .h-98.xl\\:h-100.w-73 > .xl\\:py-0.py-1\\.5.flex-row > .text-green-500.kotak-text-neo-homepage-title.leading-snug >…",
+              "html": "<span class=\"kotak-text-neo-homepage-title text-center leading-snug text-green-500\">MTF</span>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.01 (foreground color: #1da87e, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".slick-slide[data-index=\"2\"] > div > .md\\:px-3.lg\\:px-4.px-2 > .h-full > .h-98.xl\\:h-100.w-73 > .xl\\:py-0.py-1\\.5.flex-row > .text-primary-red.kotak-text-neo-homepage-title.leading-snug > .text-primar…",
+              "html": "<span class=\"kotak-text-neo-homepage-title text-center leading-snug text-primary-red\">Stockcase</span>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "div[data-index=\"5\"] > div > .md\\:px-3.lg\\:px-4.px-2 > .h-full > .h-98.xl\\:h-100.w-73 > .xl\\:py-0.py-1\\.5.flex-row > .text-green-500.kotak-text-neo-homepage-title.leading-snug > .text-green-500.kotak-t…",
+              "html": "<span class=\"kotak-text-neo-homepage-title text-center leading-snug text-green-500\">MTF</span>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.01 (foreground color: #1da87e, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "div[data-index=\"7\"] > div > .md\\:px-3.lg\\:px-4.px-2 > .h-full > .h-98.xl\\:h-100.w-73 > .xl\\:py-0.py-1\\.5.flex-row > .text-primary-red.kotak-text-neo-homepage-title.leading-snug > .text-primary-red.kot…",
+              "html": "<span class=\"kotak-text-neo-homepage-title text-center leading-snug text-primary-red\">Stockcase</span>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 4.38 (foreground color: #ed1c24, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "#incomeassets",
+              "html": "<h3 id=\"incomeassets\" class=\"text-base font-bold xl:text-[20px] jumplink\">Income Assets</h3>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.56 (foreground color: #d49619, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "durationMs": 7461,
+      "summary": {
+        "status": "ok",
+        "rulesFailed": 1,
+        "elementsAffected": 13,
+        "criticalOrSerious": 13,
+        "bySeverity": {
+          "critical": 0,
+          "serious": 13,
+          "moderate": 0,
+          "minor": 0
+        },
+        "criteriaFailed": [
+          "1.4.3"
+        ]
+      }
+    },
+    {
+      "slug": "motilal-oswal",
+      "requestedUrl": "https://www.motilaloswal.com/",
+      "scannedAt": "2026-12-05T16:06:12.165Z",
+      "httpStatus": 200,
+      "finalUrl": "https://www.motilaloswal.com/",
+      "title": "Online Share Trading and Investment Broker in India - Motilal Oswal",
+      "elementCount": 2775,
+      "accessibilityLink": false,
+      "status": "ok",
+      "passes": 29,
+      "incomplete": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "criteria": [
+            "1.4.3"
+          ],
+          "level": "AA",
+          "count": 2,
+          "examples": [
+            {
+              "target": ".risk-source-link",
+              "html": "<a href=\"https://www.sebi.gov.in/reports-and-statistics/research/jan-2023/study-analysis-of-profit-and-loss-of-individual-traders-dealing-in-equity-fando-segment_67525.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"risk-source-link\"…",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "button[data-lang=\"hi\"]",
+              "html": "<button class=\"sebi-lang-btn \" data-lang=\"hi\" aria-pressed=\"false\">हिंदी</button>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.59 (foreground color: #99a1b0, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "help": "Scrollable region must have keyboard access",
+          "description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+          "criteria": [
+            "2.1.1",
+            "2.1.3"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": ".carousel-slides",
+              "html": "<ul class=\"carousel-slides\" role=\"presentation\">",
+              "summary": "Fix any of the following: Element should have focusable content Element should be focusable"
+            }
+          ]
+        }
+      ],
+      "durationMs": 9885,
+      "summary": {
+        "status": "ok",
+        "rulesFailed": 2,
+        "elementsAffected": 3,
+        "criticalOrSerious": 3,
+        "bySeverity": {
+          "critical": 0,
+          "serious": 3,
+          "moderate": 0,
+          "minor": 0
+        },
+        "criteriaFailed": [
+          "1.4.3",
+          "2.1.1",
+          "2.1.3"
+        ]
+      }
+    },
+    {
+      "slug": "5paisa",
+      "requestedUrl": "https://www.5paisa.com/",
+      "scannedAt": "2026-12-05T16:06:14.413Z",
+      "httpStatus": 403,
+      "finalUrl": "https://www.5paisa.com/",
+      "title": "Access Denied",
+      "elementCount": 7,
+      "accessibilityLink": false,
+      "status": "blocked",
+      "note": "Page looked like a block or error page (HTTP 403, 7 elements, title \"Access Denied\"). Not ranked.",
+      "durationMs": 4714,
+      "summary": {
+        "status": "blocked"
+      }
+    },
+    {
+      "slug": "dhan",
+      "requestedUrl": "https://dhan.co/",
+      "scannedAt": "2026-12-05T16:06:15.270Z",
+      "httpStatus": 200,
+      "finalUrl": "https://dhan.co/",
+      "title": "Dhan - Online Stock Trading and Investing Platform for India",
+      "elementCount": 4968,
+      "accessibilityLink": false,
+      "status": "ok",
+      "passes": 32,
+      "incomplete": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "criteria": [
+            "1.4.3"
+          ],
+          "level": "AA",
+          "count": 11,
+          "examples": [
+            {
+              "target": "a[href$=\"trading-features/\"] > .mainbtn.lg\\:px-10.butnshadow",
+              "html": "<button class=\"lg:px-10 px-5 butnshadow py-2 lg:py-3 bg-[#EF9309] text-white rounded-[8px] lg:text-base text-sm btn1 flex items-center gap-2 font-CircularBold mainbtn\">",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.37 (foreground color: #ffffff, background color: #ef9309, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "a[href$=\"investing-features/\"] > .mainbtn.lg\\:px-10.butnshadow",
+              "html": "<button class=\"lg:px-10 px-5 butnshadow py-2 lg:py-3 bg-[#EF9309] text-white rounded-[8px] lg:text-base text-sm btn1 flex items-center gap-2 font-CircularBold mainbtn\">",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.37 (foreground color: #ffffff, background color: #ef9309, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "a[href$=\"user-first-policy/\"] > .mainbtn.lg\\:px-10.butnshadow",
+              "html": "<button class=\"lg:px-10 px-5 butnshadow py-2 lg:py-3 bg-[#EF9309] text-white rounded-[8px] lg:text-base text-sm btn1 flex items-center gap-2 font-CircularBold mainbtn\">",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.37 (foreground color: #ffffff, background color: #ef9309, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".swiper-slide-fully-visible > .slide55.md\\:p-5.h-\\[270px\\] > .pt-1.text-left",
+              "html": "<p class=\"text-[#8E8E8E] font-CircularRegular text-left text-sm pt-1\">@knahsahs_hgnis</p>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.96 (foreground color: #8e8e8e, background color: #2a4665, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".swiper-slide-fully-visible > .slide55.md\\:p-5.h-\\[270px\\] > .leading-\\[18px\\].md\\:text-sm.pt-2 > .text-\\[\\#1689C8\\][href$=\"DhanHQ\"]",
+              "html": "<a class=\"text-[#1689C8]\" href=\"https://twitter.com/DhanHQ\"> @DhanHQ </a>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.51 (foreground color: #1689c8, background color: #2a4665, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "help": "Links must be distinguishable without relying on color",
+          "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+          "criteria": [
+            "1.4.1"
+          ],
+          "level": "A",
+          "count": 18,
+          "examples": [
+            {
+              "target": ".lg\\:pb-0.pb-10.text-xs > span > .text-\\[\\#339DD7\\][rel=\"nofollow noreferrer\"][target=\"_blank\"]",
+              "html": "<a href=\"https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=help@dhan.co\" target=\"_blank\" rel=\"nofollow noreferrer\" class=\"text-[#339DD7] text-xs font-CircularRegular\">help@dhan.co.</a>",
+              "summary": "Fix any of the following: The link has insufficient color contrast of 1.08:1 with the surrounding text. (Minimum contrast is 3:1, link text: #339dd7, surrounding text: #8e8e8e) The link has no styling (such as underline) to distinguish it from the surrounding text"
+            },
+            {
+              "target": "span:nth-child(1) > .decora.vorf1[rel=\"nofollow noreferrer\"]",
+              "html": "<a href=\"https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=grievance@dhan.co\" target=\"_blank\" rel=\"nofollow noreferrer\" class=\"text-[#339DD7] decora vorf1\">grievance@dhan.co</a>",
+              "summary": "Fix any of the following: The link has insufficient color contrast of 1.08:1 with the surrounding text. (Minimum contrast is 3:1, link text: #339dd7, surrounding text: #8e8e8e) The link has no styling (such as underline) to distinguish it from the surrounding text"
+            },
+            {
+              "target": "span:nth-child(2) > .decora.vorf1[rel=\"nofollow noreferrer\"]",
+              "html": "<a href=\"https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=grievancedp@dhan.co\" target=\"_blank\" rel=\"nofollow noreferrer\" class=\"decora vorf1 text-[#339DD7]\">grievancedp@dhan.co</a>",
+              "summary": "Fix any of the following: The link has insufficient color contrast of 1.08:1 with the surrounding text. (Minimum contrast is 3:1, link text: #339dd7, surrounding text: #8e8e8e) The link has no styling (such as underline) to distinguish it from the surrounding text"
+            },
+            {
+              "target": "span:nth-child(3) > .decora.vorf1[rel=\"nofollow noreferrer\"]",
+              "html": "<a href=\"https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=complianceofficer@dhan.co\" target=\"_blank\" rel=\"nofollow noreferrer\" class=\"text-[#339DD7] decora vorf1\">complianceofficer@dhan.co</a>",
+              "summary": "Fix any of the following: The link has insufficient color contrast of 1.08:1 with the surrounding text. (Minimum contrast is 3:1, link text: #339dd7, surrounding text: #8e8e8e) The link has no styling (such as underline) to distinguish it from the surrounding text"
+            },
+            {
+              "target": ".decora.vorf1[href$=\"scores.sebi.gov.in/\"]",
+              "html": "<a href=\"https://scores.sebi.gov.in/\" target=\"_blank\" class=\"decora vorf1 text-[#339DD7]\" rel=\"nofollow noreferrer\">click here.</a>",
+              "summary": "Fix any of the following: The link has insufficient color contrast of 1.08:1 with the surrounding text. (Minimum contrast is 3:1, link text: #339dd7, surrounding text: #8e8e8e) The link has no styling (such as underline) to distinguish it from the surrounding text"
+            }
+          ]
+        }
+      ],
+      "durationMs": 9736,
+      "summary": {
+        "status": "ok",
+        "rulesFailed": 2,
+        "elementsAffected": 29,
+        "criticalOrSerious": 29,
+        "bySeverity": {
+          "critical": 0,
+          "serious": 29,
+          "moderate": 0,
+          "minor": 0
+        },
+        "criteriaFailed": [
+          "1.4.1",
+          "1.4.3"
+        ]
+      }
+    },
+    {
+      "slug": "paytm-money",
+      "requestedUrl": "https://www.paytmmoney.com/",
+      "scannedAt": "2026-12-05T16:06:19.188Z",
+      "httpStatus": 200,
+      "finalUrl": "https://www.paytmmoney.com/",
+      "title": "Paytm Money - Online Demat Account, Trading, Direct Mutual Funds and NPS",
+      "elementCount": 817,
+      "accessibilityLink": false,
+      "status": "ok",
+      "passes": 30,
+      "incomplete": 2,
+      "violations": [
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "help": "Links must be distinguishable without relying on color",
+          "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+          "criteria": [
+            "1.4.1"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": ".text-bold",
+              "html": "<a href=\"mailto:exg.support@paytmmoney.com\" class=\"text-bold text-blue hover:underline focus:underline\"> exg.support@paytmmoney.com</a>",
+              "summary": "Fix any of the following: The link has insufficient color contrast of 1.17:1 with the surrounding text. (Minimum contrast is 3:1, link text: #0184f3, surrounding text: #909090) The link has no styling (such as underline) to distinguish it from the surrounding text"
+            }
+          ]
+        }
+      ],
+      "durationMs": 8186,
+      "summary": {
+        "status": "ok",
+        "rulesFailed": 1,
+        "elementsAffected": 1,
+        "criticalOrSerious": 1,
+        "bySeverity": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "criteriaFailed": [
+          "1.4.1"
+        ]
+      }
+    },
+    {
+      "slug": "sharekhan",
+      "requestedUrl": "https://www.sharekhan.com/",
+      "scannedAt": "2026-12-05T16:06:22.121Z",
+      "httpStatus": 200,
+      "finalUrl": "https://www.sharekhan.com/",
+      "title": "Mirae Asset Sharekhan – Online Trading & Investment Platform in India",
+      "elementCount": 1401,
+      "accessibilityLink": false,
+      "status": "ok",
+      "passes": 26,
+      "incomplete": 1,
+      "violations": [
+        {
+          "id": "aria-required-children",
+          "impact": "critical",
+          "help": "Certain ARIA roles must contain particular children",
+          "description": "Ensure elements with an ARIA role that require child roles contain them",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=axeAPI",
+          "criteria": [
+            "1.3.1"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": ".text-end > ul[role=\"menu\"]",
+              "html": "<ul role=\"menu\">",
+              "summary": "Fix any of the following: Element has children which are not allowed: li"
+            }
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "criteria": [
+            "1.4.3"
+          ],
+          "level": "AA",
+          "count": 4,
+          "examples": [
+            {
+              "target": "li:nth-child(1) > a[target=\"_blank\"]",
+              "html": "<a href=\"https://www.sharekhan.com/become-franchise?utm_source=HP-Topright\" target=\"_blank\"> Become A Franchise</a>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.08 (foreground color: #ffffff, background color: #e37500, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "li:nth-child(2) > a[href$=\"faq\"]",
+              "html": "<a href=\"https://www.sharekhan.com/faq\" target=\"_blank\"> Help </a>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.08 (foreground color: #e37500, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "li:nth-child(3) > a[target=\"_blank\"]",
+              "html": "<a href=\"https://www.sharekhan.com/offers/refer-and-earn\" target=\"_blank\"> Refer &amp; Earn </a>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.08 (foreground color: #e37500, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "#slick-slide02 > .banner > .slider_disclaimer > p",
+              "html": "<p>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.19 (foreground color: #a2aab8, background color: #f7f8f9, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "image-alt",
+          "impact": "critical",
+          "help": "Images must have alternative text",
+          "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+          "criteria": [
+            "1.1.1"
+          ],
+          "level": "A",
+          "count": 2,
+          "examples": [
+            {
+              "target": ".popup-option:nth-child(1) > .option-left > .option-icon > img",
+              "html": "<img src=\"https://www.sharekhan.com/CmsApp/MediaGalary/images/apptile-202604270901328688906.svg\">",
+              "summary": "Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "target": ".popup-option:nth-child(2) > .option-left > .option-icon > img",
+              "html": "<img src=\"https://www.sharekhan.com/CmsApp/MediaGalary/images/browser-202604270901395408394.svg\">",
+              "summary": "Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "criteria": [
+            "2.5.3"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": ".loginTrade",
+              "html": "<a class=\"loginTrade\" role=\"menuitem\" href=\"https://newtrade.sharekhan.com/skweb/login/\" aria-label=\"Login or Trade\">LOGIN / TRADE</a>",
+              "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
+            }
+          ]
+        },
+        {
+          "id": "listitem",
+          "impact": "serious",
+          "help": "<li> elements must be contained in a <ul> or <ol>",
+          "description": "Ensure <li> elements are used semantically",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI",
+          "criteria": [
+            "1.3.1"
+          ],
+          "level": "A",
+          "count": 3,
+          "examples": [
+            {
+              "target": ".text-end > ul[role=\"menu\"] > li:nth-child(1)",
+              "html": "<li><a href=\"https://www.sharekhan.com/become-franchise?utm_source=HP-Topright\" target=\"_blank\"> Become A Franchise</a></li>",
+              "summary": "Fix any of the following: List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or <ol>."
+            },
+            {
+              "target": "ul[role=\"menu\"] > li:nth-child(2)",
+              "html": "<li><a href=\"https://www.sharekhan.com/faq\" target=\"_blank\"> Help </a></li>",
+              "summary": "Fix any of the following: List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or <ol>."
+            },
+            {
+              "target": "ul[role=\"menu\"] > li:nth-child(3)",
+              "html": "<li><a href=\"https://www.sharekhan.com/offers/refer-and-earn\" target=\"_blank\"> Refer &amp; Earn </a></li>",
+              "summary": "Fix any of the following: List item parent element has a role that is not role=\"list\". Ensure the parent element has role=\"list\", or move the <li> inside a <ul> or <ol>."
+            }
+          ]
+        }
+      ],
+      "durationMs": 15377,
+      "summary": {
+        "status": "ok",
+        "rulesFailed": 5,
+        "elementsAffected": 11,
+        "criticalOrSerious": 11,
+        "bySeverity": {
+          "critical": 3,
+          "serious": 8,
+          "moderate": 0,
+          "minor": 0
+        },
+        "criteriaFailed": [
+          "1.1.1",
+          "1.3.1",
+          "1.4.3",
+          "2.5.3"
+        ]
+      }
+    },
+    {
+      "slug": "nse",
+      "requestedUrl": "https://www.nseindia.com/",
+      "scannedAt": "2026-12-05T16:06:30.209Z",
+      "status": "error",
+      "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.nseindia.com/ Call log: - navigating to \"https://www.nseindia.com/\", waiting until \"domcontentloaded\"",
+      "durationMs": 170,
+      "summary": {
+        "status": "error"
+      }
+    },
+    {
+      "slug": "bse",
+      "requestedUrl": "https://www.bseindia.com/",
+      "scannedAt": "2026-12-05T16:06:27.413Z",
+      "httpStatus": 403,
+      "finalUrl": "https://www.bseindia.com/",
+      "title": "Access Denied",
+      "elementCount": 7,
+      "accessibilityLink": false,
+      "status": "blocked",
+      "note": "Page looked like a block or error page (HTTP 403, 7 elements, title \"Access Denied\"). Not ranked.",
+      "durationMs": 4674,
+      "summary": {
+        "status": "blocked"
+      }
+    },
+    {
+      "slug": "mcx",
+      "requestedUrl": "https://www.mcxindia.com/",
+      "scannedAt": "2026-12-05T16:06:30.413Z",
+      "httpStatus": 403,
+      "finalUrl": "https://www.mcxindia.com/",
+      "title": "Access Denied",
+      "elementCount": 7,
+      "accessibilityLink": false,
+      "status": "blocked",
+      "note": "Page looked like a block or error page (HTTP 403, 7 elements, title \"Access Denied\"). Not ranked.",
+      "durationMs": 4633,
+      "summary": {
+        "status": "blocked"
+      }
+    },
+    {
+      "slug": "nsdl",
+      "requestedUrl": "https://www.nsdl.co.in/",
+      "scannedAt": "2026-12-05T16:06:40.708Z",
+      "status": "error",
+      "note": "page.goto: net::ERR_CERT_DATE_INVALID at https://www.nsdl.co.in/ Call log: - navigating to \"https://www.nsdl.co.in/\", waiting until \"domcontentloaded\"",
+      "durationMs": 491,
+      "summary": {
+        "status": "error"
+      }
+    },
+    {
+      "slug": "cdsl",
+      "requestedUrl": "https://www.cdslindia.com/",
+      "scannedAt": "2026-12-05T16:06:35.075Z",
+      "httpStatus": 403,
+      "finalUrl": "https://www.cdslindia.com/",
+      "title": "Attention Required! | Cloudflare",
+      "elementCount": 47,
+      "accessibilityLink": false,
+      "status": "blocked",
+      "note": "Page looked like a block or error page (HTTP 403, 47 elements, title \"Attention Required! | Cloudflare\"). Not ranked.",
+      "durationMs": 6535,
+      "summary": {
+        "status": "blocked"
+      }
+    },
+    {
+      "slug": "sbi-mf",
+      "requestedUrl": "https://www.sbimf.com/",
+      "scannedAt": "2026-12-05T16:06:37.532Z",
+      "httpStatus": 502,
+      "finalUrl": "https://www.sbimf.com/",
+      "title": "502 Bad Gateway",
+      "elementCount": 8,
+      "accessibilityLink": false,
+      "status": "blocked",
+      "note": "Page looked like a block or error page (HTTP 502, 8 elements, title \"502 Bad Gateway\"). Not ranked.",
+      "durationMs": 5200,
+      "summary": {
+        "status": "blocked"
+      }
+    },
+    {
+      "slug": "icici-pru-mf",
+      "requestedUrl": "https://www.icicipruamc.com/",
+      "scannedAt": "2026-12-05T16:06:41.225Z",
+      "httpStatus": 200,
+      "finalUrl": "https://www.icicipruamc.com/",
+      "title": "Mutual Funds - Invest in Mutual Funds Online | ICICI Prudential MF",
+      "elementCount": 879,
+      "accessibilityLink": false,
+      "status": "ok",
+      "passes": 27,
+      "incomplete": 1,
+      "violations": [
+        {
+          "id": "aria-hidden-focus",
+          "impact": "serious",
+          "help": "ARIA hidden element must not be focusable or contain focusable elements",
+          "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+          "criteria": [
+            "4.1.2"
+          ],
+          "level": "A",
+          "count": 7,
+          "examples": [
+            {
+              "target": ".slick-slide[data-index=\"2\"][aria-hidden=\"true\"]",
+              "html": "<div data-index=\"2\" class=\"slick-slide\" tabindex=\"-1\" aria-hidden=\"true\" style=\"outline: none; width: 190px;\">",
+              "summary": "Fix all of the following: Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
+            },
+            {
+              "target": "div[aria-label=\"Quick Links\"] > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-slide[data-index=\"3\"][aria-hidden=\"true\"]",
+              "html": "<div data-index=\"3\" class=\"slick-slide\" tabindex=\"-1\" aria-hidden=\"true\" style=\"outline: none; width: 190px;\">",
+              "summary": "Fix all of the following: Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
+            },
+            {
+              "target": "div[aria-label=\"Quick Links\"] > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-slide[data-index=\"4\"][aria-hidden=\"true\"]",
+              "html": "<div data-index=\"4\" class=\"slick-slide\" tabindex=\"-1\" aria-hidden=\"true\" style=\"outline: none; width: 190px;\">",
+              "summary": "Fix all of the following: Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
+            },
+            {
+              "target": "div[aria-label=\"Quick Links\"] > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-slide[data-index=\"5\"][aria-hidden=\"true\"]",
+              "html": "<div data-index=\"5\" class=\"slick-slide\" tabindex=\"-1\" aria-hidden=\"true\" style=\"outline: none; width: 190px;\">",
+              "summary": "Fix all of the following: Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
+            },
+            {
+              "target": "div[aria-label=\"Quick Links\"] > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-slide[data-index=\"6\"][aria-hidden=\"true\"]",
+              "html": "<div data-index=\"6\" class=\"slick-slide\" tabindex=\"-1\" aria-hidden=\"true\" style=\"outline: none; width: 190px;\">",
+              "summary": "Fix all of the following: Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
+            }
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "criteria": [
+            "1.4.3"
+          ],
+          "level": "AA",
+          "count": 2,
+          "examples": [
+            {
+              "target": ".MuiButton-contained.MuiButton-containedPrimary[name=\"primaryButton\"]",
+              "html": "<button class=\"MuiButtonBase-root M...\" tabindex=\"0\" type=\"button\" name=\"primaryButton\">",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ffffff, background color: #dc6009, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".whatsapp-support__button",
+              "html": "<button class=\"MuiButtonBase-root M...\" tabindex=\"0\" type=\"button\" name=\"whatsappLink\">",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ffffff, background color: #dc6009, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "criteria": [
+            "2.5.3"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": ".banner-button",
+              "html": "<button class=\"MuiButtonBase-root M...\" tabindex=\"0\" type=\"button\" aria-label=\"Learn More about iSI...\">",
+              "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
+            }
+          ]
+        },
+        {
+          "id": "list",
+          "impact": "serious",
+          "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+          "description": "Ensure that lists are structured correctly",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+          "criteria": [
+            "1.3.1"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": ".quick-links-list",
+              "html": "<ul class=\"quick-links-list\">",
+              "summary": "Fix all of the following: List element has direct children that are not allowed: [role=region]"
+            }
+          ]
+        },
+        {
+          "id": "listitem",
+          "impact": "serious",
+          "help": "<li> elements must be contained in a <ul> or <ol>",
+          "description": "Ensure <li> elements are used semantically",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI",
+          "criteria": [
+            "1.3.1"
+          ],
+          "level": "A",
+          "count": 2,
+          "examples": [
+            {
+              "target": ".slick-current[data-index=\"0\"][aria-hidden=\"false\"] > div > .quick-links-item.text-center.css-1wxaqej",
+              "html": "<li class=\"MuiGrid-root MuiGrid-item quick-links-item text-center css-1wxaqej\" tabindex=\"-1\" style=\"width: 100%; display: inline-block;\">",
+              "summary": "Fix any of the following: List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+            },
+            {
+              "target": ".slick-active[data-index=\"1\"][aria-hidden=\"false\"] > div > .quick-links-item.text-center.css-1wxaqej",
+              "html": "<li class=\"MuiGrid-root MuiGrid-item quick-links-item text-center css-1wxaqej\" tabindex=\"-1\" style=\"width: 100%; display: inline-block;\">",
+              "summary": "Fix any of the following: List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+            }
+          ]
+        }
+      ],
+      "durationMs": 21678,
+      "summary": {
+        "status": "ok",
+        "rulesFailed": 5,
+        "elementsAffected": 13,
+        "criticalOrSerious": 13,
+        "bySeverity": {
+          "critical": 0,
+          "serious": 13,
+          "moderate": 0,
+          "minor": 0
+        },
+        "criteriaFailed": [
+          "1.3.1",
+          "1.4.3",
+          "2.5.3",
+          "4.1.2"
+        ]
+      }
+    },
+    {
+      "slug": "hdfc-mf",
+      "requestedUrl": "https://www.hdfcfund.com/",
+      "scannedAt": "2026-12-05T16:06:41.639Z",
+      "httpStatus": 403,
+      "finalUrl": "https://www.hdfcfund.com/",
+      "title": "Access Denied",
+      "elementCount": 7,
+      "accessibilityLink": false,
+      "status": "blocked",
+      "note": "Page looked like a block or error page (HTTP 403, 7 elements, title \"Access Denied\"). Not ranked.",
+      "durationMs": 4702,
+      "summary": {
+        "status": "blocked"
+      }
+    },
+    {
+      "slug": "nippon-india-mf",
+      "requestedUrl": "https://mf.nipponindiaim.com/",
+      "scannedAt": "2026-12-05T16:06:42.762Z",
+      "httpStatus": 200,
+      "finalUrl": "https://mf.nipponindiaim.com/",
+      "title": "Mutual Funds - Buy & Invest in Mutual Fund Online | Nippon India Mutual Fund",
+      "elementCount": 1526,
+      "accessibilityLink": false,
+      "status": "ok",
+      "passes": 25,
+      "incomplete": 3,
+      "violations": [
+        {
+          "id": "aria-allowed-attr",
+          "impact": "critical",
+          "help": "Elements must only use supported ARIA attributes",
+          "description": "Ensure an element's role supports its ARIA attributes",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axeAPI",
+          "criteria": [
+            "4.1.2"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": ".custom-accordion-hover",
+              "html": "<div class=\"panel-group custom-accordion-hover\" id=\"accordion\" aria-multiselectable=\"true\" style=\"padding-top: 50px;\">",
+              "summary": "Fix all of the following: ARIA attribute is not allowed: aria-multiselectable=\"true\""
+            }
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "criteria": [
+            "1.4.3"
+          ],
+          "level": "AA",
+          "count": 2,
+          "examples": [
+            {
+              "target": "#btn",
+              "html": "<input type=\"button\" id=\"btn\" value=\"SIGN UP\" style=\"cursor: pointer;\">",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.99 (foreground color: #ffffff, background color: #ff0000, font size: 13.5pt (18px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".verifyKYCBox",
+              "html": "<div class=\"verifyKYCBox\">Verify KYC</div>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 4.48 (foreground color: #ea1b23, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "help": "Links must have discernible text",
+          "description": "Ensure links have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+          "criteria": [
+            "2.4.4",
+            "4.1.2"
+          ],
+          "level": "A",
+          "count": 7,
+          "examples": [
+            {
+              "target": "#divBanner > .active.item > a[target=\"_blank\"]:nth-child(1)",
+              "html": "<a href=\"https://invest.nipponindiaim.com/#/auth/campaign?HL=N&SC=ED&PAN=\" target=\"_blank\">",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            },
+            {
+              "target": ".active.item > .row > .col-md-12 > div > .col-md-6 > .pull-right.col-md-4 > .left[href$=\"#carousel-Insight-2\"][data-slide=\"prev\"]",
+              "html": "<a class=\"left carousel-control\" role=\"button\" href=\"#carousel-Insight-2\" data-slide=\"prev\"> <i class=\"fa fa-angle-left\"></i></a>",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            },
+            {
+              "target": ".active.item > .row > .col-md-12 > div > .col-md-6 > .pull-right.col-md-4 > .right[href$=\"#carousel-Insight-2\"][data-slide=\"next\"]",
+              "html": "<a class=\"right carousel-control\" role=\"button\" href=\"#carousel-Insight-2\" data-slide=\"next\"> <i class=\"fa fa-angle-right\"></i></a>",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            },
+            {
+              "target": ".left[href$=\"#carousel-Insight-3\"][data-slide=\"prev\"]",
+              "html": "<a class=\"left carousel-control\" role=\"button\" href=\"#carousel-Insight-3\" data-slide=\"prev\"> <i class=\"fa fa-angle-left\"></i> </a>",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            },
+            {
+              "target": ".right[href$=\"#carousel-Insight-3\"][data-slide=\"next\"]",
+              "html": "<a class=\"right carousel-control\" role=\"button\" href=\"#carousel-Insight-3\" data-slide=\"next\"> <i class=\"fa fa-angle-right\"></i> </a>",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            }
+          ]
+        },
+        {
+          "id": "meta-viewport",
+          "impact": "moderate",
+          "help": "Zooming and scaling must not be disabled",
+          "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+          "criteria": [
+            "1.4.4"
+          ],
+          "level": "AA",
+          "count": 1,
+          "examples": [
+            {
+              "target": "meta[name=\"viewport\"]",
+              "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\">",
+              "summary": "Fix any of the following: maximum-scale=1 on <meta> tag disables zooming on mobile devices"
+            }
+          ]
+        }
+      ],
+      "durationMs": 9438,
+      "summary": {
+        "status": "ok",
+        "rulesFailed": 4,
+        "elementsAffected": 11,
+        "criticalOrSerious": 10,
+        "bySeverity": {
+          "critical": 1,
+          "serious": 9,
+          "moderate": 1,
+          "minor": 0
+        },
+        "criteriaFailed": [
+          "1.4.3",
+          "1.4.4",
+          "2.4.4",
+          "4.1.2"
+        ]
+      }
+    },
+    {
+      "slug": "kotak-mf",
+      "requestedUrl": "https://www.kotakmf.com/",
+      "scannedAt": "2026-12-05T16:06:46.413Z",
+      "httpStatus": 200,
+      "finalUrl": "https://www.kotakmf.com/",
+      "title": "Mutual Funds: Invest Online with Kotak Mutual Fund",
+      "elementCount": 1488,
+      "accessibilityLink": false,
+      "status": "ok",
+      "passes": 32,
+      "incomplete": 3,
+      "violations": [
+        {
+          "id": "aria-allowed-attr",
+          "impact": "critical",
+          "help": "Elements must only use supported ARIA attributes",
+          "description": "Ensure an element's role supports its ARIA attributes",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axeAPI",
+          "criteria": [
+            "4.1.2"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": "ngb-carousel",
+              "html": "<ngb-carousel tabindex=\"-1\" class=\"carousel slide\" aria-activedescendant=\"slide-ngb-slide-0\" style=\"display: block;\">",
+              "summary": "Fix all of the following: ARIA attribute is not allowed: aria-activedescendant=\"slide-ngb-slide-0\""
+            }
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "criteria": [
+            "1.4.3"
+          ],
+          "level": "AA",
+          "count": 1,
+          "examples": [
+            {
+              "target": "#learn-mf-tab-0",
+              "html": "<button _ngcontent-kotakkkk-c162=\"\" role=\"tab\" color=\"light\" type=\"button\" class=\"kmf-horz-scroller-item font-16\" id=\"learn-mf-tab-0\" data-selected=\"true\" aria-selected=\"true\" aria-controls=\"learn-mf-tabpanel\">For Beginners</button>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 4.09 (foreground color: #ed3338, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "criteria": [
+            "2.5.3"
+          ],
+          "level": "A",
+          "count": 7,
+          "examples": [
+            {
+              "target": "#quick_landing0",
+              "html": "<a _ngcontent-kotakkkk-...=\"\" class=\"kmf-card add-innerpa...\" rel=\"nofollow\" id=\"quick_landing0\" href=\"https://www.kotakbus...\" target=\"_blank\" aria-label=\"Kotak Business Hub\">",
+              "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
+            },
+            {
+              "target": "#quick_landing1",
+              "html": "<a _ngcontent-kotakkkk-...=\"\" class=\"kmf-card add-innerpa...\" rel=\"nofollow\" id=\"quick_landing1\" href=\"https://corp.kotakmf...\" target=\"_blank\" aria-label=\"Corporate Transactio...\">",
+              "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
+            },
+            {
+              "target": "#quick_landing2",
+              "html": "<a _ngcontent-kotakkkk-c162=\"\" class=\"kmf-card add-innerpadding add-radius d-flex align-items-center flex-lg-column align-items-lg-start add-start-margin cursor-pointer kmf-custom-slider-item sm-1-5 md-3 lg-6\" rel=\"null\" id=\"quick_landing2\"…",
+              "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
+            },
+            {
+              "target": "#quick_landing3",
+              "html": "<a _ngcontent-kotakkkk-...=\"\" class=\"kmf-card add-innerpa...\" rel=\"null\" id=\"quick_landing3\" href=\"https://www.kotakmf....\" aria-label=\"Calculators\">",
+              "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
+            },
+            {
+              "target": "#quick_landing4",
+              "html": "<a _ngcontent-kotakkkk-...=\"\" class=\"kmf-card add-innerpa...\" rel=\"nofollow\" id=\"quick_landing4\" href=\"https://www.kotakmf....\" aria-label=\"Account Statement\">",
+              "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "help": "Links must be distinguishable without relying on color",
+          "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+          "criteria": [
+            "1.4.1"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": ".link",
+              "html": "<a _ngcontent-kotakkkk-c162=\"\" class=\"link\" href=\"/sip\">Systematic Investment Plan (SIP)</a>",
+              "summary": "Fix any of the following: The link has insufficient color contrast of 1.12:1 with the surrounding text. (Minimum contrast is 3:1, link text: #0059c7, surrounding text: #666666) The link has no styling (such as underline) to distinguish it from the surrounding text"
+            }
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "help": "Links must have discernible text",
+          "description": "Ensure links have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+          "criteria": [
+            "2.4.4",
+            "4.1.2"
+          ],
+          "level": "A",
+          "count": 3,
+          "examples": [
+            {
+              "target": "li:nth-child(3) > .mx-0.row[_ngcontent-kotakkkk-c149=\"\"] > .px-0.col-12.align-items-center > div[_ngcontent-kotakkkk-c149=\"\"] > .footer-label.font-16[href=\"\"]",
+              "html": "<a _ngcontent-kotakkkk-c149=\"\" color=\"light\" class=\"mb-0 font-16 weight-400 footer-label\" href=\"\"></a>",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            },
+            {
+              "target": "li:nth-child(4) > .mx-0.row[_ngcontent-kotakkkk-c149=\"\"] > .px-0.col-12.align-items-center > div[_ngcontent-kotakkkk-c149=\"\"] > .footer-label.font-16[href=\"\"]",
+              "html": "<a _ngcontent-kotakkkk-c149=\"\" color=\"light\" class=\"mb-0 font-16 weight-400 footer-label\" href=\"\"></a>",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            },
+            {
+              "target": "li:nth-child(5) > .mx-0.row[_ngcontent-kotakkkk-c149=\"\"] > .px-0.col-12.align-items-center > div[_ngcontent-kotakkkk-c149=\"\"] > .footer-label.font-16[href=\"\"]",
+              "html": "<a _ngcontent-kotakkkk-c149=\"\" color=\"light\" class=\"mb-0 font-16 weight-400 footer-label\" href=\"\"></a>",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            }
+          ]
+        }
+      ],
+      "durationMs": 21365,
+      "summary": {
+        "status": "ok",
+        "rulesFailed": 5,
+        "elementsAffected": 13,
+        "criticalOrSerious": 13,
+        "bySeverity": {
+          "critical": 1,
+          "serious": 12,
+          "moderate": 0,
+          "minor": 0
+        },
+        "criteriaFailed": [
+          "1.4.1",
+          "1.4.3",
+          "2.4.4",
+          "2.5.3",
+          "4.1.2"
+        ]
+      }
+    },
+    {
+      "slug": "axis-mf",
+      "requestedUrl": "https://www.axismf.com/",
+      "scannedAt": "2026-12-05T16:06:52.254Z",
+      "httpStatus": 200,
+      "finalUrl": "https://www.axismf.com/",
+      "title": "Mutual Funds: Invest in Mutual Funds Online | Axis Mutual Fund",
+      "elementCount": 2965,
+      "accessibilityLink": false,
+      "status": "ok",
+      "passes": 27,
+      "incomplete": 0,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "criteria": [
+            "1.4.3"
+          ],
+          "level": "AA",
+          "count": 3,
+          "examples": [
+            {
+              "target": ".ticker-item:nth-child(1) > .card-header-holder[target=\"_blank\"][rel=\"noopener noreferrer\"] > .change.green",
+              "html": "<span class=\"change green\">3Y<!-- --> : <!-- -->13.46<!-- --> %</span>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.55 (foreground color: #3bb865, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".card-header-holder:nth-child(1) > .trending-fund-item > .return-values",
+              "html": "<span class=\"return-values\">3Y<!-- --> - <!-- -->34.43%<img fetchpriority=\"low\" class=\"uparrow_svg\" src=\"/assets/uparrow_icon_green.svg\" height=\"5px\" width=\"10px\" alt=\"uparrow\"></span>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.55 (foreground color: #3bb865, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".card-header-holder:nth-child(2) > .trending-fund-item > .return-values",
+              "html": "<span class=\"return-values\">3Y<!-- --> - <!-- -->17.91%<img fetchpriority=\"low\" class=\"uparrow_svg\" src=\"/assets/uparrow_icon_green.svg\" height=\"5px\" width=\"10px\" alt=\"uparrow\"></span>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.55 (foreground color: #3bb865, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "criteria": [
+            "2.5.3"
+          ],
+          "level": "A",
+          "count": 5,
+          "examples": [
+            {
+              "target": ".ticker-item:nth-child(1) > .card-header-holder[target=\"_blank\"][rel=\"noopener noreferrer\"]",
+              "html": "<a href=\"/mutual-funds/hybrid-balance-funds/axis-multi-asset-allocation-fund/tp-dg/direct\" target=\"_blank\" aria-label=\"Axis Multi Asset Allocation Fund\" class=\"card-header-holder\" rel=\"noopener noreferrer\">",
+              "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
+            },
+            {
+              "target": ".tab-body > .firstfold-new-homepage > .quick-links-bar > .quickpay-slider-outer > .quickpay-slider-inner > .quickpay-items-wrapper > .quickpay-card[aria-label=\"Go to campaign/house of index\"][href=\"/c…",
+              "html": "<a href=\"/campaign/house-of-index\" aria-label=\"Go to campaign/house of index\" class=\"quickpay-card\"><img fetchpriority=\"low\" src=\"https://www.axismf.com/1/2/2389/PassiveSolutions.svg\" alt=\"icon\" class=\"card-icon\"><span class=\"card-text\">Exp…",
+              "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
+            },
+            {
+              "target": ".tab-body > .firstfold-new-homepage > .quick-links-bar > .quickpay-slider-outer > .quickpay-slider-inner > .quickpay-items-wrapper > .quickpay-card[href$=\"daily-sip\"][aria-label=\"Go to campaign/daily …",
+              "html": "<a href=\"/campaign/daily-sip\" aria-label=\"Go to campaign/daily sip\" class=\"quickpay-card\"><img fetchpriority=\"low\" src=\"https://www.axismf.com/1/2/2389/RozanaHomepagePopularLink.svg\" alt=\"icon\" class=\"card-icon\"><span class=\"card-text\">Roza…",
+              "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
+            },
+            {
+              "target": ".trending-funds-section > .card-header-holder:nth-child(1)",
+              "html": "<a href=\"/mutual-funds/fof-domestic/axis-silver-fund-of-fund/sv-dg/direct\" aria-label=\"Go to mutual funds/fof domestic/axis silver fund of fund/sv dg/direct\" class=\"card-header-holder\" style=\"text-decoration:none;color:inherit\">",
+              "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
+            },
+            {
+              "target": ".card-header-holder:nth-child(2)",
+              "html": "<a href=\"/mutual-funds/equity-funds/axis-innovation-fund/ss-dg/direct\" aria-label=\"Go to mutual funds/equity funds/axis innovation fund/ss dg/direct\" class=\"card-header-holder\" style=\"text-decoration:none;color:inherit\">",
+              "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
+            }
+          ]
+        },
+        {
+          "id": "meta-viewport",
+          "impact": "moderate",
+          "help": "Zooming and scaling must not be disabled",
+          "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+          "criteria": [
+            "1.4.4"
+          ],
+          "level": "AA",
+          "count": 1,
+          "examples": [
+            {
+              "target": "meta[name=\"viewport\"]:nth-child(3)",
+              "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\">",
+              "summary": "Fix any of the following: maximum-scale=1 on <meta> tag disables zooming on mobile devices"
+            }
+          ]
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "help": "Scrollable region must have keyboard access",
+          "description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+          "criteria": [
+            "2.1.1",
+            "2.1.3"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": ".why-should-you-card-container",
+              "html": "<div class=\"why-should-you-card-container\">",
+              "summary": "Fix any of the following: Element should have focusable content Element should be focusable"
+            }
+          ]
+        }
+      ],
+      "durationMs": 9380,
+      "summary": {
+        "status": "ok",
+        "rulesFailed": 4,
+        "elementsAffected": 10,
+        "criticalOrSerious": 9,
+        "bySeverity": {
+          "critical": 0,
+          "serious": 9,
+          "moderate": 1,
+          "minor": 0
+        },
+        "criteriaFailed": [
+          "1.4.3",
+          "1.4.4",
+          "2.1.1",
+          "2.1.3",
+          "2.5.3"
+        ]
+      }
+    },
+    {
+      "slug": "absl-mf",
+      "requestedUrl": "https://mutualfund.adityabirlacapital.com/",
+      "scannedAt": "2026-12-05T16:07:01.669Z",
+      "httpStatus": 200,
+      "finalUrl": "https://mutualfund.adityabirlacapital.com/",
+      "title": "Invest in Mutual Fund Plans Online | Aditya Birla Sun Life Mutual Fund",
+      "elementCount": 7434,
+      "accessibilityLink": false,
+      "status": "ok",
+      "passes": 28,
+      "incomplete": 3,
+      "violations": [
+        {
+          "id": "aria-hidden-focus",
+          "impact": "serious",
+          "help": "ARIA hidden element must not be focusable or contain focusable elements",
+          "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+          "criteria": [
+            "4.1.2"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": "#readArticle-carousel-0 > .slick-list.draggable > .slick-track > .read-box.container-box[data-slick-index=\"4\"]",
+              "html": "<div class=\"read-box container-box slick-slide\" onclick=\"window.location.href='https://mutualfund.adityabirlacapital.com/blog/gold-silver-in-multi-asset-allocation-portfolio'\" style=\"cursor: pointer; width: 350px;\" data-slick-index=\"4\" aria…",
+              "summary": "Fix all of the following: Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
+            }
+          ]
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "impact": "critical",
+          "help": "ARIA attributes must conform to valid values",
+          "description": "Ensure all ARIA attributes have valid values",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=axeAPI",
+          "criteria": [
+            "4.1.2"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": "#leadformflip",
+              "html": "<button class=\"btn btn-link collapsed\" type=\"button\" data-toggle=\"collapse\" data-target=\"#collapseOne\" aria-expanded=\"true\" aria-controls=\"collapseOne\" id=\"leadformflip\"> Need Help for Investing </button>",
+              "summary": "Fix all of the following: Invalid ARIA attribute value: aria-controls=\"collapseOne\""
+            }
+          ]
+        },
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "help": "Buttons must have discernible text",
+          "description": "Ensure buttons have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+          "criteria": [
+            "4.1.2"
+          ],
+          "level": "A",
+          "count": 3,
+          "examples": [
+            {
+              "target": ".levelTwoItemsModalWrapper > .levelItemsModalWrapperInn > .levelitemModal-accWrap > .accordionwrapmain > .accordion-item-mb:nth-child(2) > .accordion-header > .accordion-button[type=\"button\"]",
+              "html": "<button class=\"accordion-button\" type=\"button\">",
+              "summary": "Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> Element's defaul…"
+            },
+            {
+              "target": "#refreshGetInTouchCaptchaBtn",
+              "html": "<button type=\"button\" id=\"refreshGetInTouchCaptchaBtn\" class=\"btn btn-outline-secondary\"> <i class=\"fa fa-refresh\" aria-hidden=\"true\"></i> </button>",
+              "summary": "Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> Element's defaul…"
+            },
+            {
+              "target": ".language-logo-privy-cmp-AE1VSVI8T5",
+              "html": "<button data-privy-action=\"toggleBanner\" data-privy-arg0=\"preference\" class=\"language-logo-privy-cmp-AE1VSVI8T5\">",
+              "summary": "Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> Element's defaul…"
+            }
+          ]
+        },
+        {
+          "id": "image-alt",
+          "impact": "critical",
+          "help": "Images must have alternative text",
+          "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+          "criteria": [
+            "1.1.1"
+          ],
+          "level": "A",
+          "count": 67,
+          "examples": [
+            {
+              "target": ".mob_brand_log > img[src=\"/-/media/192x65.png\"]",
+              "html": "<img src=\"/-/media/192x65.png\">",
+              "summary": "Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "target": ".call_ico_mob > img",
+              "html": "<img src=\"/Content/Navigation/assets/images/phone-icon.svg\">",
+              "summary": "Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "target": ".userprof_mob > img",
+              "html": "<img src=\"/Content/Navigation/assets/images/user-icon.svg\">",
+              "summary": "Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "target": ".level1-items:nth-child(1) > .levelItemsModalWrapper > .levelItemsModalWrapperInn > .backButtonArea-row > .backButtonArea.backButtonAreaRow.bactTextWrap > .leftbackicon > img",
+              "html": "<img src=\"/Content/Navigation/assets/images/arrow-left-back.svg\">",
+              "summary": "Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "target": ".level1-items:nth-child(2) > .levelItemsModalWrapper > .levelItemsModalWrapperInn > .backButtonArea-row > .backButtonArea.backButtonAreaRow.bactTextWrap > .leftbackicon > img",
+              "html": "<img src=\"/Content/Navigation/assets/images/arrow-left-back.svg\">",
+              "summary": "Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        },
+        {
+          "id": "label",
+          "impact": "critical",
+          "help": "Form elements must have labels",
+          "description": "Ensure every form element has a label",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+          "criteria": [
+            "4.1.2"
+          ],
+          "level": "A",
+          "count": 2,
+          "examples": [
+            {
+              "target": "#leadRemark",
+              "html": "<textarea class=\"git-custom-input\" maxlength=\"1000\" id=\"leadRemark\"></textarea>",
+              "summary": "Fix any of the following: Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element has no placeholder attribute Element's default semantics were not overridde…"
+            },
+            {
+              "target": "#leadTerms",
+              "html": "<input type=\"checkbox\" class=\"git-form-check-input form-check-input me-3\" id=\"leadTerms\" checked=\"\">",
+              "summary": "Fix any of the following: Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element has no placeholder attribute Element's default semantics were not overridde…"
+            }
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "help": "Links must have discernible text",
+          "description": "Ensure links have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+          "criteria": [
+            "2.4.4",
+            "4.1.2"
+          ],
+          "level": "A",
+          "count": 16,
+          "examples": [
+            {
+              "target": ".mob_brand_log",
+              "html": "<a href=\"https://mutualfund.adityabirlacapital.com/\" class=\"mob_brand_log\"><img src=\"/-/media/192x65.png\"></a>",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            },
+            {
+              "target": ".call_ico_mob",
+              "html": "<a href=\"tel:1800-270-7000\" class=\"call_ico_mob\"><img src=\"/Content/Navigation/assets/images/phone-icon.svg\"></a>",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            },
+            {
+              "target": ".userprof_mob",
+              "html": "<a href=\"https://mutualfund.adityabirlacapital.com/portal/investor/login?null=\" class=\"userprof_mob\"><img src=\"/Content/Navigation/assets/images/user-icon.svg\"></a>",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            },
+            {
+              "target": ".slick-current.slick-active[data-slick-index=\"3\"] > .links",
+              "html": "<a href=\"https://abslamc-frontend-prod.web.app/app_redirect\" class=\"links\" tabindex=\"0\">",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            },
+            {
+              "target": ".bran_logo_footer > a[href=\"\"]",
+              "html": "<a href=\"\"><img src=\"/-/media/192x65-png-logo.png?extension=webp&amp;extension=webp\"></a>",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            }
+          ]
+        },
+        {
+          "id": "listitem",
+          "impact": "serious",
+          "help": "<li> elements must be contained in a <ul> or <ol>",
+          "description": "Ensure <li> elements are used semantically",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI",
+          "criteria": [
+            "1.3.1"
+          ],
+          "level": "A",
+          "count": 2,
+          "examples": [
+            {
+              "target": ".dropdown > .dropdownMenu-li.mega-dropdown.dropdown_main:nth-child(1)",
+              "html": "<li class=\"mega-dropdown list-inline-item dropdown_main dropdown dropdownMenu-li\">",
+              "summary": "Fix any of the following: List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+            },
+            {
+              "target": ".dropdown > .dropdownMenu-li.mega-dropdown.dropdown_main:nth-child(2)",
+              "html": "<li class=\"mega-dropdown list-inline-item dropdown_main dropdown dropdownMenu-li\">",
+              "summary": "Fix any of the following: List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+            }
+          ]
+        },
+        {
+          "id": "meta-viewport",
+          "impact": "moderate",
+          "help": "Zooming and scaling must not be disabled",
+          "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+          "criteria": [
+            "1.4.4"
+          ],
+          "level": "AA",
+          "count": 1,
+          "examples": [
+            {
+              "target": "meta[name=\"viewport\"]",
+              "html": "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1\">",
+              "summary": "Fix any of the following: maximum-scale=1 on <meta> tag disables zooming on mobile devices"
+            }
+          ]
+        }
+      ],
+      "durationMs": 21057,
+      "summary": {
+        "status": "ok",
+        "rulesFailed": 8,
+        "elementsAffected": 93,
+        "criticalOrSerious": 92,
+        "bySeverity": {
+          "critical": 73,
+          "serious": 19,
+          "moderate": 1,
+          "minor": 0
+        },
+        "criteriaFailed": [
+          "1.1.1",
+          "1.3.1",
+          "1.4.4",
+          "2.4.4",
+          "4.1.2"
+        ]
+      }
+    },
+    {
+      "slug": "uti-mf",
+      "requestedUrl": "https://www.utimf.com/",
+      "scannedAt": "2026-12-05T16:07:02.943Z",
+      "httpStatus": 200,
+      "finalUrl": "https://www.utimf.com/",
+      "title": "Invest in Mutual Funds - Mutual Funds Investment Online - UTI Mutual Fund",
+      "elementCount": 943,
+      "accessibilityLink": false,
+      "status": "ok",
+      "passes": 32,
+      "incomplete": 4,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "criteria": [
+            "1.4.3"
+          ],
+          "level": "AA",
+          "count": 2,
+          "examples": [
+            {
+              "target": ".d-xl-none > .cta-link.btn[aria-label=\"View All Trending Funds\"]",
+              "html": "<button _ngcontent-ng-c1755765476=\"\" type=\"button\" class=\"btn cta-link\" aria-label=\"View All Trending Funds\" jsaction=\"click:;\">View All</button>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 4.25 (foreground color: #bd560f, background color: #f0f5f9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".evg-cta",
+              "html": "<a class=\"evg-cta evg-btn evg-btn-primary evg-btn-lg evg-light-on-dark\" href=\"https://onelink.to/65my5c?utm_source=salesforce&amp;utm_medium=personalisation&amp;utm_campaign=digitalasset_downloadapp&amp;utm_term=sep&amp;utm_content=2025\" ar…",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.6 (foreground color: #ffffff, background color: #f48220, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "image-alt",
+          "impact": "critical",
+          "help": "Images must have alternative text",
+          "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+          "criteria": [
+            "1.1.1"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": ".evg-slide-in > img",
+              "html": "<img src=\"https://image.utimutualfund.co.in/lib/fe347060067d75756c0c7d/m/1/8f4eee53-555f-4617-9c77-c941f5792869.png\">",
+              "summary": "Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "criteria": [
+            "2.5.3"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": ".notification-image",
+              "html": "<div _ngcontent-ng-c2565649378=\"\" tabindex=\"0\" role=\"button\" aria-label=\"Notifications\" aria-haspopup=\"true\" aria-controls=\"notifications-dialog-panel\" class=\"notification-image\" aria-expanded=\"false\" jsaction=\"click:;keydown:;\">",
+              "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
+            }
+          ]
+        },
+        {
+          "id": "list",
+          "impact": "serious",
+          "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+          "description": "Ensure that lists are structured correctly",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+          "criteria": [
+            "1.3.1"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": ".header-nav-right-side-area-list",
+              "html": "<ul _ngcontent-ng-c2565649378=\"\" class=\"header-nav-right-side-area-list d-flex justify-content-end\">",
+              "summary": "Fix all of the following: List element has direct children that are not allowed: [role=button]"
+            }
+          ]
+        },
+        {
+          "id": "meta-viewport",
+          "impact": "moderate",
+          "help": "Zooming and scaling must not be disabled",
+          "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+          "criteria": [
+            "1.4.4"
+          ],
+          "level": "AA",
+          "count": 1,
+          "examples": [
+            {
+              "target": "meta[name=\"viewport\"]",
+              "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover\">",
+              "summary": "Fix any of the following: maximum-scale=1.0 on <meta> tag disables zooming on mobile devices"
+            }
+          ]
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "help": "Select element must have an accessible name",
+          "description": "Ensure select element has an accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axeAPI",
+          "criteria": [
+            "4.1.2"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": "#selected-option",
+              "html": "<select _ngcontent-ng-c2307214414=\"\" id=\"selected-option\" class=\"nav-link nav-link-font header-opt ng-untouched ng-pristine ng-valid\">",
+              "summary": "Fix any of the following: Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element's default semantics were not overridden with role=\"none\" or role=\"presentat…"
+            }
+          ]
+        }
+      ],
+      "durationMs": 9960,
+      "summary": {
+        "status": "ok",
+        "rulesFailed": 6,
+        "elementsAffected": 7,
+        "criticalOrSerious": 6,
+        "bySeverity": {
+          "critical": 2,
+          "serious": 4,
+          "moderate": 1,
+          "minor": 0
+        },
+        "criteriaFailed": [
+          "1.1.1",
+          "1.3.1",
+          "1.4.3",
+          "1.4.4",
+          "2.5.3",
+          "4.1.2"
+        ]
+      }
+    },
+    {
+      "slug": "mirae-asset-mf",
+      "requestedUrl": "https://www.miraeassetmf.co.in/",
+      "scannedAt": "2026-12-05T16:07:07.849Z",
+      "httpStatus": 200,
+      "finalUrl": "https://www.miraeassetmf.co.in/",
+      "title": "A Mutual Fund for Every Investor | Mirae Asset",
+      "elementCount": 2087,
+      "accessibilityLink": false,
+      "status": "ok",
+      "passes": 38,
+      "incomplete": 3,
+      "violations": [
+        {
+          "id": "aria-allowed-attr",
+          "impact": "critical",
+          "help": "Elements must only use supported ARIA attributes",
+          "description": "Ensure an element's role supports its ARIA attributes",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axeAPI",
+          "criteria": [
+            "4.1.2"
+          ],
+          "level": "A",
+          "count": 6,
+          "examples": [
+            {
+              "target": ".active.owl-item > .text-center > .goal-option[aria-label=\"Wealth Creation, not selected\"][href=\"javascript:void(0);\"]",
+              "html": "<a class=\"goal-option\" href=\"javascript:void(0);\" aria-selected=\"false\" aria-label=\"Wealth Creation, not selected\"><img src=\"/images/default-source/default-album/wealth.png\" alt=\"\" aria-hidden=\"true\"><p>Wealth <br>Creation </p></a>",
+              "summary": "Fix all of the following: ARIA attribute is not allowed: aria-selected=\"false\""
+            },
+            {
+              "target": ".owl-item:nth-child(5) > .text-center > .goal-option[href=\"javascript:void(0);\"]",
+              "html": "<a class=\"goal-option\" href=\"javascript:void(0);\" aria-selected=\"false\" aria-label=\"Retirement Planning, not selected\"><img src=\"/images/default-source/default-album/retirement_new.png\" alt=\"\" aria-hidden=\"true\"><p>Retirement <br>Planning <…",
+              "summary": "Fix all of the following: ARIA attribute is not allowed: aria-selected=\"false\""
+            },
+            {
+              "target": ".owl-item:nth-child(6) > .text-center > .goal-option[aria-label=\"Dream Home, not selected\"][href=\"javascript:void(0);\"]",
+              "html": "<a class=\"goal-option\" href=\"javascript:void(0);\" aria-selected=\"false\" aria-label=\"Dream Home, not selected\"><img src=\"/images/default-source/default-album/dreamhouse.png\" alt=\"\" aria-hidden=\"true\"><p>Dream <br>Home </p></a>",
+              "summary": "Fix all of the following: ARIA attribute is not allowed: aria-selected=\"false\""
+            },
+            {
+              "target": ".owl-item:nth-child(7) > .text-center > .goal-option[href=\"javascript:void(0);\"]",
+              "html": "<a class=\"goal-option\" href=\"javascript:void(0);\" aria-selected=\"false\" aria-label=\"Child's Education, not selected\"><img src=\"/images/default-source/default-album/kidseducation.png\" alt=\"\" aria-hidden=\"true\"><p>Child's <br>Education </p></…",
+              "summary": "Fix all of the following: ARIA attribute is not allowed: aria-selected=\"false\""
+            },
+            {
+              "target": ".owl-item:nth-child(8) > .text-center > .goal-option[aria-label=\"Child's Marriage, not selected\"][href=\"javascript:void(0);\"]",
+              "html": "<a class=\"goal-option\" href=\"javascript:void(0);\" aria-selected=\"false\" aria-label=\"Child's Marriage, not selected\"><img src=\"/images/default-source/default-album/kidmarriage.png\" alt=\"\" aria-hidden=\"true\"><p>Child's <br>Marriage </p></a>",
+              "summary": "Fix all of the following: ARIA attribute is not allowed: aria-selected=\"false\""
+            }
+          ]
+        },
+        {
+          "id": "aria-required-children",
+          "impact": "critical",
+          "help": "Certain ARIA roles must contain particular children",
+          "description": "Ensure elements with an ARIA role that require child roles contain them",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=axeAPI",
+          "criteria": [
+            "1.3.1"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": "#accordionGroupClosed",
+              "html": "<div class=\"panel-group\" id=\"accordionGroupClosed\" role=\"tablist\" aria-multiselectable=\"true\">",
+              "summary": "Fix any of the following: Element has children which are not allowed: a[aria-label], a"
+            }
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "criteria": [
+            "1.4.3"
+          ],
+          "level": "AA",
+          "count": 26,
+          "examples": [
+            {
+              "target": "#knowmore_mirae-asset-flexi-cap-fund",
+              "html": "<a id=\"knowmore_mirae-asset-flexi-cap-fund\" href=\"/mutual-fund-scheme/equity-fund/mirae-asset-flexi-cap-fund\" aria-labelledby=\"FC knowmore_mirae-asset-flexi-cap-fund\" class=\"HomeKnowLink\">Know More <i class=\"fa fa-angle-right\" aria-hidden=\"…",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.59 (foreground color: #f58220, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "#investNow_FC",
+              "html": "<a id=\"investNow_FC\" href=\"https://transact.miraeassetmf.co.in\" target=\"_blank\" tar=\"\" class=\"HomePlanLink\" aria-labelledby=\"FC investNow_FC\">Invest Now <i class=\"fa fa-angle-right\" aria-hidden=\"true\"></i></a>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.59 (foreground color: #ffffff, background color: #f58220, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "#knowmore_mirae-asset-balanced-advantage-fund",
+              "html": "<a id=\"knowmore_mirae-asset-balanced-advantage-fund\" href=\"/mutual-fund-scheme/hybrid-fund/mirae-asset-balanced-advantage-fund\" aria-labelledby=\"BA knowmore_mirae-asset-balanced-advantage-fund\" class=\"HomeKnowLink\">Know More <i class=\"fa fa…",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.59 (foreground color: #f58220, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "#investNow_BA",
+              "html": "<a id=\"investNow_BA\" href=\"https://transact.miraeassetmf.co.in\" target=\"_blank\" tar=\"\" class=\"HomePlanLink\" aria-labelledby=\"BA investNow_BA\">Invest Now <i class=\"fa fa-angle-right\" aria-hidden=\"true\"></i></a>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.59 (foreground color: #ffffff, background color: #f58220, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "#knowmore_mirae-asset-diversified-equity-allocator-passive-fof",
+              "html": "<a id=\"knowmore_mirae-asset-diversified-equity-allocator-passive-fof\" href=\"/mutual-fund-scheme/fund-of-funds/mirae-asset-diversified-equity-allocator-passive-fof\" aria-labelledby=\"EA knowmore_mirae-asset-diversified-equity-allocator-passiv…",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.59 (foreground color: #f58220, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "definition-list",
+          "impact": "serious",
+          "help": "<dl> elements must only directly contain properly-ordered <dt> and <dd> groups, <script>, <template> or <div> elements",
+          "description": "Ensure <dl> elements are structured correctly",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/definition-list?application=axeAPI",
+          "criteria": [
+            "1.3.1"
+          ],
+          "level": "A",
+          "count": 3,
+          "examples": [
+            {
+              "target": ".col-md-4:nth-child(1) > .homeFundPlan > .topPad > .fund-details",
+              "html": "<dl class=\"fund-details row\">",
+              "summary": "Fix all of the following: dl element has direct children that are not allowed: div > div"
+            },
+            {
+              "target": ".col-md-4:nth-child(2) > .homeFundPlan > .topPad > .fund-details",
+              "html": "<dl class=\"fund-details row\">",
+              "summary": "Fix all of the following: dl element has direct children that are not allowed: div > div"
+            },
+            {
+              "target": ".col-md-4:nth-child(3) > .homeFundPlan > .topPad > .fund-details",
+              "html": "<dl class=\"fund-details row\">",
+              "summary": "Fix all of the following: dl element has direct children that are not allowed: div > div"
+            }
+          ]
+        },
+        {
+          "id": "dlitem",
+          "impact": "serious",
+          "help": "<dt> and <dd> elements must be contained by a <dl>",
+          "description": "Ensure <dt> and <dd> elements are contained by a <dl>",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/dlitem?application=axeAPI",
+          "criteria": [
+            "1.3.1"
+          ],
+          "level": "A",
+          "count": 6,
+          "examples": [
+            {
+              "target": ".col-md-4:nth-child(1) > .homeFundPlan > .topPad > .fund-details > .col-md-6:nth-child(2) > .benchmark > dt",
+              "html": "<dt class=\"needed-here\">Benchmark</dt>",
+              "summary": "Fix any of the following: Description list item does not have a <dl> parent element"
+            },
+            {
+              "target": "#\\31 043",
+              "html": "<dd class=\"here-needed\" id=\"1043\">Nifty 500 TRI</dd>",
+              "summary": "Fix any of the following: Description list item does not have a <dl> parent element"
+            },
+            {
+              "target": ".col-md-4:nth-child(2) > .homeFundPlan > .topPad > .fund-details > .col-md-6:nth-child(2) > .benchmark > dt",
+              "html": "<dt class=\"needed-here\">Benchmark</dt>",
+              "summary": "Fix any of the following: Description list item does not have a <dl> parent element"
+            },
+            {
+              "target": "#\\31 036",
+              "html": "<dd class=\"here-needed\" id=\"1036\">Nifty 50 Hybrid Composite Debt 50:50 Index</dd>",
+              "summary": "Fix any of the following: Description list item does not have a <dl> parent element"
+            },
+            {
+              "target": ".col-md-4:nth-child(3) > .homeFundPlan > .topPad > .fund-details > .col-md-6:nth-child(2) > .benchmark > dt",
+              "html": "<dt class=\"needed-here\">Benchmark</dt>",
+              "summary": "Fix any of the following: Description list item does not have a <dl> parent element"
+            }
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "help": "Links must have discernible text",
+          "description": "Ensure links have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+          "criteria": [
+            "2.4.4",
+            "4.1.2"
+          ],
+          "level": "A",
+          "count": 6,
+          "examples": [
+            {
+              "target": "#homebanner12",
+              "html": "<a href=\"/campaigns/exchange-traded-funds\" target=\"_blank\" id=\"homebanner12\" class=\"banner12\" tabindex=\"-1\">",
+              "summary": "Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            },
+            {
+              "target": "#homebanner13",
+              "html": "<a href=\"/sapna-in-progress\" target=\"_blank\" id=\"homebanner13\" class=\"banner13\" tabindex=\"-1\">",
+              "summary": "Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            },
+            {
+              "target": "#homebanner14",
+              "html": "<a href=\"/campaigns/women-and-investing\" target=\"_blank\" id=\"homebanner14\" class=\"banner14\" tabindex=\"-1\">",
+              "summary": "Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            },
+            {
+              "target": ".text-right > .closeIcon[href=\"javascript:void(0)\"]",
+              "html": "<a class=\"closeIcon\" href=\"javascript:void(0)\" id=\"cookie\"><span aria-hidden=\"true\">x</span> </a>",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            },
+            {
+              "target": ".btnloadSec > .closeIcon[href=\"javascript:void(0)\"]",
+              "html": "<a class=\"closeIcon\" href=\"javascript:void(0)\" id=\"cookie\"></a>",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            }
+          ]
+        },
+        {
+          "id": "list",
+          "impact": "serious",
+          "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+          "description": "Ensure that lists are structured correctly",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+          "criteria": [
+            "1.3.1"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": ".footerSocail",
+              "html": "<ul class=\"col-md-6 text-end footerSocail\" aria-label=\"Social media links\">",
+              "summary": "Fix all of the following: List element has direct children that are not allowed: h2"
+            }
+          ]
+        },
+        {
+          "id": "nested-interactive",
+          "impact": "serious",
+          "help": "Interactive controls must not be nested",
+          "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+          "criteria": [
+            "4.1.2"
+          ],
+          "level": "A",
+          "count": 6,
+          "examples": [
+            {
+              "target": "#headingOne",
+              "html": "<div class=\"panel-heading\" id=\"headingOne\" role=\"tab\"> <h2 class=\"panel-title\"><a class=\"collapsed accordion-toggle\" aria-expanded=\"true\" aria-controls=\"collapseCloseOne\" href=\"#collapseCloseOne\" data-parent=\"#accordionGroupClosed\" data-tog…",
+              "summary": "Fix any of the following: Element has focusable descendants. Move them outside of the element, or remove them."
+            },
+            {
+              "target": "#headingTwo",
+              "html": "<div class=\"panel-heading\" id=\"headingTwo\" role=\"tab\"> <h2 class=\"panel-title\"><a class=\"collapsed\" aria-expanded=\"true\" aria-controls=\"collapseCloseTwo\" href=\"#collapseCloseTwo\" data-parent=\"#accordionGroupClosed\" data-toggle=\"collapse\">Fu…",
+              "summary": "Fix any of the following: Element has focusable descendants. Move them outside of the element, or remove them."
+            },
+            {
+              "target": "#headingThree",
+              "html": "<div class=\"panel-heading\" id=\"headingThree\" role=\"tab\"> <h2 class=\"panel-title\"><a class=\"collapsed\" aria-expanded=\"true\" aria-controls=\"collapseCloseThree\" href=\"#collapseCloseThree\" data-parent=\"#accordionGroupClosed\" data-toggle=\"collap…",
+              "summary": "Fix any of the following: Element has focusable descendants. Move them outside of the element, or remove them."
+            },
+            {
+              "target": "#headingFour",
+              "html": "<div class=\"panel-heading\" id=\"headingFour\" role=\"tab\"> <h2 class=\"panel-title\"><a class=\"collapsed\" aria-expanded=\"true\" aria-controls=\"collapseCloseFour\" href=\"#collapseCloseFour\" data-parent=\"#accordionGroupClosed\" data-toggle=\"collapse\"…",
+              "summary": "Fix any of the following: Element has focusable descendants. Move them outside of the element, or remove them."
+            },
+            {
+              "target": "#headingFive",
+              "html": "<div class=\"panel-heading\" id=\"headingFive\" role=\"tab\"> <h2 class=\"panel-title\"><a class=\"collapsed\" aria-expanded=\"true\" aria-controls=\"collapseCloseFive\" href=\"#collapseCloseFive\" data-parent=\"#accordionGroupClosed\" data-toggle=\"collapse\"…",
+              "summary": "Fix any of the following: Element has focusable descendants. Move them outside of the element, or remove them."
+            }
+          ]
+        }
+      ],
+      "durationMs": 10159,
+      "summary": {
+        "status": "ok",
+        "rulesFailed": 8,
+        "elementsAffected": 55,
+        "criticalOrSerious": 55,
+        "bySeverity": {
+          "critical": 7,
+          "serious": 48,
+          "moderate": 0,
+          "minor": 0
+        },
+        "criteriaFailed": [
+          "1.3.1",
+          "1.4.3",
+          "2.4.4",
+          "4.1.2"
+        ]
+      }
+    },
+    {
+      "slug": "ppfas-mf",
+      "requestedUrl": "https://amc.ppfas.com/",
+      "scannedAt": "2026-12-05T16:07:12.948Z",
+      "httpStatus": 200,
+      "finalUrl": "https://amc.ppfas.com/",
+      "title": "PPFAS Mutual Fund - Invest in Mutual Funds | Start SIP Online",
+      "elementCount": 1154,
+      "accessibilityLink": true,
+      "status": "ok",
+      "passes": 29,
+      "incomplete": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "criteria": [
+            "1.4.3"
+          ],
+          "level": "AA",
+          "count": 19,
+          "examples": [
+            {
+              "target": ".btn-success",
+              "html": "<a href=\"https://selfinvest.ppfas.com/investor/new\" class=\"btn btn-success px-4\" data-base-font-size=\"16\">Start Investing</a>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.14 (foreground color: #ffffff, background color: #1aa74f, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".btn-outline-success",
+              "html": "<a href=\"/schemes/\" class=\"btn btn-outline-success px-4\" data-base-font-size=\"16\">View All Schemes</a>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.14 (foreground color: #1aa74f, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".quick-link-badge",
+              "html": "<span class=\"quick-link-badge\" data-base-font-size=\"10\">New</span>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.14 (foreground color: #ffffff, background color: #1aa74f, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "div[data-scheme=\"ppfcf\"] > .card-content-section > .fund-stats > .stat-item:nth-child(1) > .stat-label",
+              "html": "<div class=\"stat-label\">Min SIP Amount</div>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.53 (foreground color: #9ca3af, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": "div[data-scheme=\"ppfcf\"] > .card-content-section > .fund-stats > .nav-stat.stat-item > .stat-label",
+              "html": "<div class=\"stat-label\">NAV</div>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.53 (foreground color: #9ca3af, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "criteria": [
+            "2.5.3"
+          ],
+          "level": "A",
+          "count": 3,
+          "examples": [
+            {
+              "target": "#ppfas-hdr-mobile-btn-decrease",
+              "html": "<button id=\"ppfas-hdr-mobile-btn-decrease\" aria-label=\"Decrease font size\" data-base-font-size=\"15\">A-</button>",
+              "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
+            },
+            {
+              "target": "#ppfas-hdr-mobile-btn-increase",
+              "html": "<button id=\"ppfas-hdr-mobile-btn-increase\" aria-label=\"Increase font size\" data-base-font-size=\"15\">A+</button>",
+              "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
+            },
+            {
+              "target": ".ppfas-hdr-mobile-actions > button[data-bs-target=\"#ppfas-hdr-notification-panel\"][aria-label=\"View notifications\"][data-bs-toggle=\"offcanvas\"]",
+              "html": "<button type=\"button\" class=\"btn text-light\" id=\"notifBell\" data-bs-toggle=\"offcanvas\" data-bs-target=\"#ppfas-hdr-notification-panel\" aria-label=\"View notifications\" data-base-font-size=\"20\">",
+              "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "help": "Links must be distinguishable without relying on color",
+          "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+          "criteria": [
+            "1.4.1"
+          ],
+          "level": "A",
+          "count": 2,
+          "examples": [
+            {
+              "target": "p:nth-child(1) > a[target=\"_blank\"]",
+              "html": "<a href=\"https://amc.ppfas.com/schemes/fund-manager-performance/\" target=\"_blank\" style=\"color: #1AA74F;\" data-base-font-size=\"16\">Click here</a>",
+              "summary": "Fix any of the following: The link has insufficient color contrast of 1.49:1 with the surrounding text. (Minimum contrast is 3:1, link text: #1aa74f, surrounding text: #6c757d) The link has no styling (such as underline) to distinguish it from the surrounding text"
+            },
+            {
+              "target": "p:nth-child(2) > a[target=\"_blank\"]",
+              "html": "<a href=\"https://amc.ppfas.com/downloads/kim-sid-and-sai/\" target=\"_blank\" style=\"color: #1AA74F;\" data-base-font-size=\"16\">Download SID,KIM AND SAI</a>",
+              "summary": "Fix any of the following: The link has insufficient color contrast of 1.49:1 with the surrounding text. (Minimum contrast is 3:1, link text: #1aa74f, surrounding text: #6c757d) The link has no styling (such as underline) to distinguish it from the surrounding text"
+            }
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "help": "Links must have discernible text",
+          "description": "Ensure links have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+          "criteria": [
+            "2.4.4",
+            "4.1.2"
+          ],
+          "level": "A",
+          "count": 3,
+          "examples": [
+            {
+              "target": ".col-lg-4.col-md-6.col-12:nth-child(1) > a",
+              "html": "<a href=\"/investor-desk/financial-calculators/future-value-calculator/\" data-base-font-size=\"16\"> </a>",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            },
+            {
+              "target": ".col-lg-4.col-md-6.col-12:nth-child(2) > a",
+              "html": "<a href=\"/investor-desk/financial-calculators/monthly-sip-calculator/\" data-base-font-size=\"16\"> </a>",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            },
+            {
+              "target": ".col-lg-4.col-md-6.col-12:nth-child(3) > a",
+              "html": "<a href=\"/investor-desk/financial-calculators/lumpsum-calculator/\" data-base-font-size=\"16\"> </a>",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            }
+          ]
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "help": "Select element must have an accessible name",
+          "description": "Ensure select element has an accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axeAPI",
+          "criteria": [
+            "4.1.2"
+          ],
+          "level": "A",
+          "count": 7,
+          "examples": [
+            {
+              "target": "div[data-scheme=\"ppfcf\"] > .card-top-section > .return-display > .return-label > .period-dropdown",
+              "html": "<select class=\"period-dropdown\"><option value=\"1y\">1Y Return</option><option value=\"3y\">3Y Return</option><option value=\"5y\">5Y Return</option><option value=\"10y\">10Y Return</option><option value=\"si\">Since Inception</option></select>",
+              "summary": "Fix any of the following: Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element's default semantics were not overridden with role=\"none\" or role=\"presentat…"
+            },
+            {
+              "target": "div[data-scheme=\"pptsf\"] > .card-top-section > .return-display > .return-label > .period-dropdown",
+              "html": "<select class=\"period-dropdown\"><option value=\"1y\">1Y Return</option><option value=\"3y\">3Y Return</option><option value=\"5y\">5Y Return</option><option value=\"si\">Since Inception</option></select>",
+              "summary": "Fix any of the following: Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element's default semantics were not overridden with role=\"none\" or role=\"presentat…"
+            },
+            {
+              "target": "div[data-scheme=\"ppchf\"] > .card-top-section > .return-display > .return-label > .period-dropdown",
+              "html": "<select class=\"period-dropdown\"><option value=\"1y\">1Y Return</option><option value=\"3y\">3Y Return</option><option value=\"5y\">5Y Return</option><option value=\"si\">Since Inception</option></select>",
+              "summary": "Fix any of the following: Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element's default semantics were not overridden with role=\"none\" or role=\"presentat…"
+            },
+            {
+              "target": "div[data-scheme=\"ppdaaf\"] > .card-top-section > .return-display > .return-label > .period-dropdown",
+              "html": "<select class=\"period-dropdown\"><option value=\"1y\">1Y Return</option><option value=\"si\">Since Inception</option></select>",
+              "summary": "Fix any of the following: Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element's default semantics were not overridden with role=\"none\" or role=\"presentat…"
+            },
+            {
+              "target": "div[data-scheme=\"pplcf\"] > .card-top-section > .return-display > .return-label > .period-dropdown",
+              "html": "<select class=\"period-dropdown\"><option value=\"si\">Since Inception</option></select>",
+              "summary": "Fix any of the following: Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element's default semantics were not overridden with role=\"none\" or role=\"presentat…"
+            }
+          ]
+        }
+      ],
+      "durationMs": 7688,
+      "summary": {
+        "status": "ok",
+        "rulesFailed": 5,
+        "elementsAffected": 34,
+        "criticalOrSerious": 34,
+        "bySeverity": {
+          "critical": 7,
+          "serious": 27,
+          "moderate": 0,
+          "minor": 0
+        },
+        "criteriaFailed": [
+          "1.4.1",
+          "1.4.3",
+          "2.4.4",
+          "2.5.3",
+          "4.1.2"
+        ]
+      }
+    },
+    {
+      "slug": "cams",
+      "requestedUrl": "https://www.camsonline.com/",
+      "scannedAt": "2026-12-05T16:07:18.051Z",
+      "httpStatus": 200,
+      "finalUrl": "https://www.camsonline.com/",
+      "title": "Mutual Funds India Hub for Investors & Distributors | CAMS Online",
+      "elementCount": 1425,
+      "accessibilityLink": true,
+      "status": "ok",
+      "passes": 27,
+      "incomplete": 3,
+      "violations": [
+        {
+          "id": "aria-hidden-focus",
+          "impact": "serious",
+          "help": "ARIA hidden element must not be focusable or contain focusable elements",
+          "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+          "criteria": [
+            "4.1.2"
+          ],
+          "level": "A",
+          "count": 13,
+          "examples": [
+            {
+              "target": "#swiper-wrapper-fca93ffcc450657a > .swiper-slide-next[aria-label=\"2 / 2\"][data-swiper-slide-index=\"1\"]",
+              "html": "<div data-swiper-slide-index=\"1\" class=\"inner_slide swiper-slide ng-star-inserted swiper-slide-next\" style=\"width: 404px;\" aria-hidden=\"true\" role=\"group\" aria-label=\"2 / 2\">",
+              "summary": "Fix all of the following: Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
+            },
+            {
+              "target": ".cloned.ng-tns-c266-1.owl-item:nth-child(1) > .col[role=\"tabpanel\"][aria-hidden=\"true\"]",
+              "html": "<div _ngcontent-camsonline-server-c280=\"\" class=\"col flex ng-star-inserted\" id=\"slide-3\" role=\"tabpanel\" aria-label=\"Slide 4 of 6CAMS launches report on B30 trends \" tabindex=\"-1\" aria-hidden=\"true\" style=\"\">",
+              "summary": "Fix all of the following: Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
+            },
+            {
+              "target": ".cloned.ng-tns-c266-1.owl-item:nth-child(2) > .col[role=\"tabpanel\"][aria-hidden=\"true\"]",
+              "html": "<div _ngcontent-camsonline-server-c280=\"\" class=\"col flex ng-star-inserted\" id=\"slide-4\" role=\"tabpanel\" aria-label=\"Slide 5 of 6CAMSRep crosses 1 Crore e-policies \" tabindex=\"-1\" aria-hidden=\"true\" style=\"\">",
+              "summary": "Fix all of the following: Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
+            },
+            {
+              "target": ".cloned.ng-tns-c266-1.owl-item:nth-child(3) > .col[role=\"tabpanel\"][aria-hidden=\"true\"]",
+              "html": "<div _ngcontent-camsonline-server-c280=\"\" class=\"col flex ng-star-inserted\" id=\"slide-5\" role=\"tabpanel\" aria-label=\"Slide 6 of 6Over 30 years as enduring innovators \" tabindex=\"-1\" aria-hidden=\"true\" style=\"\">",
+              "summary": "Fix all of the following: Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
+            },
+            {
+              "target": ".active.ng-tns-c266-1.owl-item > .col[role=\"tabpanel\"][aria-hidden=\"true\"]",
+              "html": "<div _ngcontent-camsonline-server-c280=\"\" class=\"col flex ng-star-inserted\" id=\"slide-0\" role=\"tabpanel\" aria-label=\"Slide 1 of 6CAMS delivers strong Q1 FY'27 performance \" tabindex=\"-1\" aria-hidden=\"true\" style=\"\">",
+              "summary": "Fix all of the following: Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
+            }
+          ]
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "help": "Elements must only use permitted ARIA attributes",
+          "description": "Ensure ARIA attributes are not prohibited for an element's role",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+          "criteria": [
+            "4.1.2"
+          ],
+          "level": "A",
+          "count": 10,
+          "examples": [
+            {
+              "target": "a[aria-label=\"Mutual funds\"]",
+              "html": "<a _ngcontent-camsonline-server-c272=\"\" class=\"link\" tabindex=\"0\" aria-label=\"Mutual funds\"></a>",
+              "summary": "Fix all of the following: aria-label attribute cannot be used on \"a\" elements with no valid role attribute."
+            },
+            {
+              "target": "a[aria-label=\"Alternatives Services\"]",
+              "html": "<a _ngcontent-camsonline-server-c272=\"\" class=\"link\" tabindex=\"0\" aria-label=\"Alternatives Services\"></a>",
+              "summary": "Fix all of the following: aria-label attribute cannot be used on \"a\" elements with no valid role attribute."
+            },
+            {
+              "target": "a[aria-label=\"CAMSfinserv\"]",
+              "html": "<a _ngcontent-camsonline-server-c272=\"\" class=\"link\" tabindex=\"0\" aria-label=\"CAMSfinserv\"></a>",
+              "summary": "Fix all of the following: aria-label attribute cannot be used on \"a\" elements with no valid role attribute."
+            },
+            {
+              "target": "a[aria-label=\"National Pension System\"]",
+              "html": "<a _ngcontent-camsonline-server-c272=\"\" class=\"link\" tabindex=\"0\" aria-label=\"National Pension System\"></a>",
+              "summary": "Fix all of the following: aria-label attribute cannot be used on \"a\" elements with no valid role attribute."
+            },
+            {
+              "target": "a[aria-label=\"Camspay\"]",
+              "html": "<a _ngcontent-camsonline-server-c272=\"\" class=\"link\" tabindex=\"0\" aria-label=\"Camspay\"></a>",
+              "summary": "Fix all of the following: aria-label attribute cannot be used on \"a\" elements with no valid role attribute."
+            }
+          ]
+        },
+        {
+          "id": "aria-required-parent",
+          "impact": "critical",
+          "help": "Certain ARIA roles must be contained by particular parents",
+          "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=axeAPI",
+          "criteria": [
+            "1.3.1"
+          ],
+          "level": "A",
+          "count": 9,
+          "examples": [
+            {
+              "target": ".dot_sec[role=\"listitem\"]:nth-child(1)",
+              "html": "<span _ngcontent-camsonline-server-c279=\"\" role=\"listitem\" class=\"dot_sec ng-star-inserted\">",
+              "summary": "Fix any of the following: Required ARIA parent role not present: list"
+            },
+            {
+              "target": ".dot_sec[role=\"listitem\"]:nth-child(2)",
+              "html": "<span _ngcontent-camsonline-server-c279=\"\" role=\"listitem\" class=\"dot_sec ng-star-inserted\">",
+              "summary": "Fix any of the following: Required ARIA parent role not present: list"
+            },
+            {
+              "target": ".dot_sec[role=\"listitem\"]:nth-child(3)",
+              "html": "<span _ngcontent-camsonline-server-c279=\"\" role=\"listitem\" class=\"dot_sec ng-star-inserted\">",
+              "summary": "Fix any of the following: Required ARIA parent role not present: list"
+            },
+            {
+              "target": "div[aria-controls=\"slide-0\"]",
+              "html": "<div _ngcontent-camsonline-server-c267=\"\" class=\"owl-dot active ng-star-inserted\" aria-current=\"true\" aria-selected=\"true\" aria-label=\"Go to slide 1\" role=\"tab\" tabindex=\"0\" aria-controls=\"slide-0\" data-keyboard=\"true\"><span _ngcontent-cams…",
+              "summary": "Fix any of the following: Required ARIA parent role not present: tablist"
+            },
+            {
+              "target": "div[aria-controls=\"slide-1\"]",
+              "html": "<div _ngcontent-camsonline-server-c267=\"\" class=\"owl-dot ng-star-inserted\" aria-current=\"false\" aria-selected=\"false\" aria-label=\"Go to slide 2\" role=\"tab\" tabindex=\"0\" aria-controls=\"slide-1\" data-keyboard=\"true\"><span _ngcontent-camsonlin…",
+              "summary": "Fix any of the following: Required ARIA parent role not present: tablist"
+            }
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "criteria": [
+            "2.5.3"
+          ],
+          "level": "A",
+          "count": 1,
+          "examples": [
+            {
+              "target": ".view-all-btn",
+              "html": "<div _ngcontent-camsonline-server-c280=\"\" role=\"button\" tabindex=\"0\" aria-label=\"Read more news updates\" class=\"view-all-btn\"> Read more updates </div>",
+              "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ],
+      "durationMs": 12705,
+      "summary": {
+        "status": "ok",
+        "rulesFailed": 4,
+        "elementsAffected": 33,
+        "criticalOrSerious": 33,
+        "bySeverity": {
+          "critical": 9,
+          "serious": 24,
+          "moderate": 0,
+          "minor": 0
+        },
+        "criteriaFailed": [
+          "1.3.1",
+          "2.5.3",
+          "4.1.2"
+        ]
+      }
+    },
+    {
+      "slug": "kfintech",
+      "requestedUrl": "https://www.kfintech.com/",
+      "scannedAt": "2026-12-05T16:07:20.674Z",
+      "httpStatus": 403,
+      "finalUrl": "https://www.kfintech.com/",
+      "title": "403 Forbidden",
+      "elementCount": 6,
+      "accessibilityLink": false,
+      "status": "blocked",
+      "note": "Page looked like a block or error page (HTTP 403, 6 elements, title \"403 Forbidden\"). Not ranked.",
+      "durationMs": 5295,
+      "summary": {
+        "status": "blocked"
+      }
+    }
+  ]
+}
