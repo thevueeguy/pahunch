@@ -1,0 +1,29 @@
+{
+  "name": "pahunch",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An open, weekly tracker of how accessible India's SEBI-regulated investing platforms are.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "prebuild": "node scanner/copy-data.mjs",
+    "build": "next build",
+    "start": "npx serve out",
+    "scan": "node scanner/scan.mjs",
+    "scan:one": "node scanner/scan.mjs --only"
+  },
+  "dependencies": {
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "axe-core": "4.14.1",
+    "playwright": "1.65.2",
+    "typescript": "^5.6.0"
+  }
+}

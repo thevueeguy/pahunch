@@ -1,0 +1,39 @@
+{
+  "categories": {
+    "broker": "Stock brokers",
+    "mii": "Exchanges and depositories",
+    "amc": "Mutual fund houses",
+    "rta": "Registrars and transfer agents"
+  },
+  "entities": [
+    { "slug": "zerodha", "name": "Zerodha", "category": "broker", "url": "https://zerodha.com/" },
+    { "slug": "groww", "name": "Groww", "category": "broker", "url": "https://groww.in/" },
+    { "slug": "angel-one", "name": "Angel One", "category": "broker", "url": "https://www.angelone.in/" },
+    { "slug": "upstox", "name": "Upstox", "category": "broker", "url": "https://upstox.com/" },
+    { "slug": "icici-direct", "name": "ICICI Direct", "category": "broker", "url": "https://www.icicidirect.com/" },
+    { "slug": "hdfc-securities", "name": "HDFC Securities", "category": "broker", "url": "https://www.hdfcsec.com/" },
+    { "slug": "kotak-securities", "name": "Kotak Securities", "category": "broker", "url": "https://www.kotaksecurities.com/" },
+    { "slug": "motilal-oswal", "name": "Motilal Oswal", "category": "broker", "url": "https://www.motilaloswal.com/" },
+    { "slug": "5paisa", "name": "5paisa", "category": "broker", "url": "https://www.5paisa.com/" },
+    { "slug": "dhan", "name": "Dhan", "category": "broker", "url": "https://dhan.co/" },
+    { "slug": "paytm-money", "name": "Paytm Money", "category": "broker", "url": "https://www.paytmmoney.com/" },
+    { "slug": "sharekhan", "name": "Sharekhan", "category": "broker", "url": "https://www.sharekhan.com/" },
+    { "slug": "nse", "name": "National Stock Exchange (NSE)", "category": "mii", "url": "https://www.nseindia.com/" },
+    { "slug": "bse", "name": "BSE", "category": "mii", "url": "https://www.bseindia.com/" },
+    { "slug": "mcx", "name": "Multi Commodity Exchange (MCX)", "category": "mii", "url": "https://www.mcxindia.com/" },
+    { "slug": "nsdl", "name": "NSDL", "category": "mii", "url": "https://nsdl.co.in/" },
+    { "slug": "cdsl", "name": "CDSL", "category": "mii", "url": "https://www.cdslindia.com/" },
+    { "slug": "sbi-mf", "name": "SBI Mutual Fund", "category": "amc", "url": "https://www.sbimf.com/" },
+    { "slug": "icici-pru-mf", "name": "ICICI Prudential Mutual Fund", "category": "amc", "url": "https://www.icicipruamc.com/" },
+    { "slug": "hdfc-mf", "name": "HDFC Mutual Fund", "category": "amc", "url": "https://www.hdfcfund.com/" },
+    { "slug": "nippon-india-mf", "name": "Nippon India Mutual Fund", "category": "amc", "url": "https://mf.nipponindiaim.com/" },
+    { "slug": "kotak-mf", "name": "Kotak Mutual Fund", "category": "amc", "url": "https://www.kotakmf.com/" },
+    { "slug": "axis-mf", "name": "Axis Mutual Fund", "category": "amc", "url": "https://www.axismf.com/" },
+    { "slug": "absl-mf", "name": "Aditya Birla Sun Life Mutual Fund", "category": "amc", "url": "https://mutualfund.adityabirlacapital.com/" },
+    { "slug": "uti-mf", "name": "UTI Mutual Fund", "category": "amc", "url": "https://www.utimf.com/" },
+    { "slug": "mirae-asset-mf", "name": "Mirae Asset Mutual Fund", "category": "amc", "url": "https://www.miraeassetmf.co.in/" },
+    { "slug": "ppfas-mf", "name": "PPFAS Mutual Fund", "category": "amc", "url": "https://amc.ppfas.com/" },
+    { "slug": "cams", "name": "CAMS", "category": "rta", "url": "https://www.camsonline.com/" },
+    { "slug": "kfintech", "name": "KFintech", "category": "rta", "url": "https://www.kfintech.com/" }
+  ]
+}

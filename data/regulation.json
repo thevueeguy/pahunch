@@ -1,0 +1,69 @@
+{
+  "deadline": "2027-01-31",
+  "deadlineLabel": "SEBI deadline to finish accessibility audits and fix their findings",
+  "events": [
+    {
+      "date": "2024-11-08",
+      "title": "Supreme Court: Rajive Raturi v. Union of India",
+      "body": "The Court held that the accessibility rules under the RPwD Act could not be merely advisory and directed the Union Government to frame mandatory accessibility rules.",
+      "source": "Supreme Court judgment (PDF)",
+      "url": "https://api.sci.gov.in/supremecourt/2005/9321/9321_2005_1_1503_56986_Judgement_08-Nov-2024.pdf"
+    },
+    {
+      "date": "2025-04-30",
+      "title": "Supreme Court: Pragya Prasun v. Union of India",
+      "body": "The Court affirmed that digital access is part of the right to life under Article 21 and issued directions to make digital KYC accessible.",
+      "source": "AZB & Partners analysis",
+      "url": "https://www.azbpartners.com/bank/bridging-the-digital-divide-indias-evolving-accessibility-framework/"
+    },
+    {
+      "date": "2025-07-31",
+      "title": "SEBI makes digital accessibility mandatory for all regulated entities",
+      "body": "Circular SEBI/HO/ITD-1/ITD_VIAP/P/CIR/2025/111 requires websites, apps and investor documents to follow WCAG 2.1 (or later), GIGW and IS 17802, with audits by IAAP-certified professionals and a phased timeline.",
+      "source": "Deque summary of the circular",
+      "url": "https://www.deque.com/blog/sebi-sets-a-new-standard-for-digital-accessibility-in-finance-in-india/"
+    },
+    {
+      "date": "2025-08-29",
+      "title": "SEBI extends the first deadlines",
+      "body": "Platform lists moved to 30 September 2025, auditor appointment to 14 December 2025, audits to 30 April 2026 and remediation to 31 July 2026.",
+      "source": "Moneycontrol, via TradingView",
+      "url": "https://in.tradingview.com/news/moneycontrol%3A7fcfba0fb094b%3A0-sebi-extends-digital-accessibility-compliance-timelines-for-investment-advisors-and-research-analysts"
+    },
+    {
+      "date": "2025-09-25",
+      "title": "SEBI publishes compliance guidelines and reporting formats",
+      "body": "Circular SEBI/HO/ITD-1/ITD_VIAP/P/CIR/2025/131 sets out how regulated entities report their accessibility audits and compliance.",
+      "source": "SEBI circular",
+      "url": "https://www.sebi.gov.in/legal/circulars/sep-2025/compliance-guidelines-for-digital-accessibility-circular-rights-of-persons-with-disabilities-act-2016-and-rules-made-thereunder-mandatory-compliance-by-all-regulated-entities-dated-july-31-2025-_96862.html"
+    },
+    {
+      "date": "2025-12-08",
+      "title": "SEBI replaces the auditor deadline with a readiness report",
+      "body": "The 14 December 2025 auditor-appointment deadline was replaced by a readiness status report due 31 March 2026, and accessibility complaints were added to SCORES.",
+      "source": "Summary on DEV Community",
+      "url": "https://dev.to/mr_manushukla/sebis-31-october-2026-accessibility-deadline-audit-and-remediation-now-share-one-date-1567"
+    },
+    {
+      "date": "2026-07-20",
+      "title": "Draft RPwD (Amendment) Rules, 2026 published",
+      "body": "The draft rules make IS 17802 the baseline and would extend mandatory accessibility to companies outside India that serve Indian users. Comments were invited for 30 days.",
+      "source": "ThePrint",
+      "url": "https://theprint.in/tech/global-tech-firms-to-come-under-indias-mandatory-disability-access-rules-face-fines-licence-risk/2997906/"
+    },
+    {
+      "date": "2026-07-29",
+      "title": "Supreme Court asks the Centre to strengthen the draft rules",
+      "body": "The Court asked the Government to consider expert and litigant suggestions in detail and listed the matter for hearing in January 2027.",
+      "source": "Deccan Chronicle (PTI)",
+      "url": "https://www.deccanchronicle.com/amp/legalnews/sc-asks-centre-to-consider-suggestions-to-make-disabled-friendly-rules-more-robust-1974930"
+    },
+    {
+      "date": "2026-10-30",
+      "title": "SEBI extends audit and remediation to 31 January 2027",
+      "body": "Circular HO/53/12/13(2)2026-ITD5-M2IPC/I/24856/2026 extends the deadline for appointing an IAAP auditor, conducting the audit and fixing its findings to 31 January 2027. Other provisions stay unchanged.",
+      "source": "SEBI circular (PDF)",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1793363799724.pdf"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+name: Weekly accessibility scan
+
+on:
+  schedule:
+    # Mondays at 03:17 UTC (08:47 IST)
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run scan
+      - name: Commit results
+        run: |
+          git config user.name "pahunch-bot"
+          git config user.email "pahunch-bot@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Weekly scan $(date -u +%Y-%m-%d)"
+            git push
+          fi
