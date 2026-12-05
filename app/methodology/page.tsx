@@ -62,6 +62,7 @@ export default function MethodologyPage() {
           caught about 57% of issues by volume. Keyboard use, screen-reader flow and meaningful alt text need a human.
         </li>
         <li>A home page is one page. Account opening, login and KYC journeys matter more to users and are planned next.</li>
+        <li>Content inside embedded frames (iframes), such as third-party chat widgets, is not tested.</li>
         <li>Results are a snapshot. Sites change, and a scan can be affected by A/B tests, pop-ups or regional content.</li>
         <li>
           Some sites block automated browsers, or visitors from outside India. Weekly scans run on GitHub&rsquo;s servers, so these sites can show as
