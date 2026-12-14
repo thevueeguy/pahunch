@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-07T13:42:23.367Z",
+  "scannedAt": "2026-12-14T19:32:08.534Z",
   "tool": {
     "axeCore": "4.14.1",
     "playwright": "1.65.2",
@@ -17,7 +17,7 @@
     {
       "slug": "zerodha",
       "requestedUrl": "https://zerodha.com/",
-      "scannedAt": "2026-12-07T13:40:39.761Z",
+      "scannedAt": "2026-12-14T19:30:22.766Z",
       "httpStatus": 200,
       "finalUrl": "https://zerodha.com/",
       "title": "Zerodha: Online brokerage platform for stock trading & investing",
@@ -67,7 +67,7 @@
           ]
         }
       ],
-      "durationMs": 6670,
+      "durationMs": 7141,
       "summary": {
         "status": "ok",
         "rulesFailed": 1,
@@ -87,7 +87,7 @@
     {
       "slug": "groww",
       "requestedUrl": "https://groww.in/",
-      "scannedAt": "2026-12-07T13:40:39.781Z",
+      "scannedAt": "2026-12-14T19:30:22.775Z",
       "httpStatus": 200,
       "finalUrl": "https://groww.in/",
       "title": "Groww - Online Demat, Trading and Direct Mutual Fund Investment in India",
@@ -175,7 +175,7 @@
           ]
         }
       ],
-      "durationMs": 10552,
+      "durationMs": 9250,
       "summary": {
         "status": "ok",
         "rulesFailed": 3,
@@ -197,17 +197,17 @@
     {
       "slug": "angel-one",
       "requestedUrl": "https://www.angelone.in/",
-      "scannedAt": "2026-12-07T13:40:39.772Z",
+      "scannedAt": "2026-12-14T19:30:22.791Z",
       "httpStatus": 200,
       "finalUrl": "https://www.angelone.in/",
       "title": "Online Trading & Stock Broking in India | Angel One",
-      "elementCount": 1994,
+      "elementCount": 2054,
       "accessibilityLink": true,
       "status": "ok",
       "passes": 30,
       "incomplete": 1,
       "violations": [],
-      "durationMs": 18923,
+      "durationMs": 9380,
       "summary": {
         "status": "ok",
         "rulesFailed": 0,
@@ -225,11 +225,11 @@
     {
       "slug": "upstox",
       "requestedUrl": "https://upstox.com/",
-      "scannedAt": "2026-12-07T13:40:46.516Z",
+      "scannedAt": "2026-12-14T19:30:29.970Z",
       "httpStatus": 200,
       "finalUrl": "https://upstox.com/",
       "title": "Trade & Invest: Online Share Market Trading App in India | Upstox",
-      "elementCount": 2377,
+      "elementCount": 2375,
       "accessibilityLink": false,
       "status": "ok",
       "passes": 29,
@@ -289,7 +289,7 @@
           ]
         }
       ],
-      "durationMs": 7925,
+      "durationMs": 6968,
       "summary": {
         "status": "ok",
         "rulesFailed": 2,
@@ -310,11 +310,11 @@
     {
       "slug": "icici-direct",
       "requestedUrl": "https://www.icicidirect.com/",
-      "scannedAt": "2026-12-07T13:40:50.415Z",
+      "scannedAt": "2026-12-14T19:30:32.092Z",
       "httpStatus": 200,
       "finalUrl": "https://www.icicidirect.com/",
       "title": "ICICI Direct - Online Share Trading in India At Low Brokerage",
-      "elementCount": 1853,
+      "elementCount": 1862,
       "accessibilityLink": true,
       "status": "ok",
       "passes": 29,
@@ -334,7 +334,7 @@
           "examples": [
             {
               "target": ".CHGPER_NIFTY_50",
-              "html": "<div class=\"changeInPer positive fs-12 lh-sm CHGPER_NIFTY_50\" aria-live=\"polite\" aria-label=\"Nifty 50 change percentage\">0.20% <span class=\"upDown_icon d-inline-block ms-1\" role=\"img\" aria-label=\"up\"></span></div>",
+              "html": "<div class=\"changeInPer positive fs-12 lh-sm CHGPER_NIFTY_50\" aria-live=\"polite\" aria-label=\"Nifty 50 change percentage\">0.79% <span class=\"upDown_icon d-inline-block ms-1\" role=\"img\" aria-label=\"up\"></span></div>",
               "summary": "Fix any of the following: Element has insufficient color contrast of 3.22 (foreground color: #269c32, background color: #fdf1ec, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
             },
             {
@@ -380,7 +380,7 @@
           ]
         }
       ],
-      "durationMs": 7893,
+      "durationMs": 8335,
       "summary": {
         "status": "ok",
         "rulesFailed": 2,
@@ -402,11 +402,11 @@
     {
       "slug": "hdfc-securities",
       "requestedUrl": "https://www.hdfcsec.com/",
-      "scannedAt": "2026-12-07T13:40:54.519Z",
+      "scannedAt": "2026-12-14T19:30:32.225Z",
       "httpStatus": 200,
       "finalUrl": "https://www.hdfcsec.com/",
       "title": "Open Trading Account Online & Invest in Stock, MF, IPO & More with HDFC Securities",
-      "elementCount": 1118,
+      "elementCount": 1131,
       "accessibilityLink": false,
       "status": "ok",
       "passes": 27,
@@ -422,7 +422,7 @@
             "4.1.2"
           ],
           "level": "A",
-          "count": 9,
+          "count": 10,
           "examples": [
             {
               "target": "button[data-slide=\"0\"]",
@@ -486,14 +486,14 @@
           ]
         }
       ],
-      "durationMs": 7748,
+      "durationMs": 7484,
       "summary": {
         "status": "ok",
         "rulesFailed": 2,
-        "elementsAffected": 13,
-        "criticalOrSerious": 13,
+        "elementsAffected": 14,
+        "criticalOrSerious": 14,
         "bySeverity": {
-          "critical": 9,
+          "critical": 10,
           "serious": 4,
           "moderate": 0,
           "minor": 0
@@ -507,11 +507,11 @@
     {
       "slug": "kotak-securities",
       "requestedUrl": "https://www.kotaksecurities.com/",
-      "scannedAt": "2026-12-07T13:40:58.370Z",
+      "scannedAt": "2026-12-14T19:30:37.013Z",
       "httpStatus": 200,
       "finalUrl": "https://www.kotakneo.com/",
       "title": "Online Stock Trading & Investment Platform - Kotak Neo",
-      "elementCount": 3101,
+      "elementCount": 3076,
       "accessibilityLink": true,
       "status": "ok",
       "passes": 33,
@@ -557,7 +557,7 @@
           ]
         }
       ],
-      "durationMs": 6752,
+      "durationMs": 6651,
       "summary": {
         "status": "ok",
         "rulesFailed": 1,
@@ -577,11 +577,11 @@
     {
       "slug": "motilal-oswal",
       "requestedUrl": "https://www.motilaloswal.com/",
-      "scannedAt": "2026-12-07T13:40:58.749Z",
+      "scannedAt": "2026-12-14T19:30:39.775Z",
       "httpStatus": 200,
       "finalUrl": "https://www.motilaloswal.com/",
       "title": "Online Share Trading and Investment Broker in India - Motilal Oswal",
-      "elementCount": 2852,
+      "elementCount": 2607,
       "accessibilityLink": false,
       "status": "ok",
       "passes": 29,
@@ -597,32 +597,17 @@
             "1.4.3"
           ],
           "level": "AA",
-          "count": 6,
+          "count": 2,
           "examples": [
             {
-              "target": ".sebi-prefix",
-              "html": "<span class=\"sebi-prefix\"><strong>SEBI</strong> presents</span>",
-              "summary": "Fix any of the following: Element has insufficient color contrast of 4.39 (foreground color: #6d798e, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+              "target": ".risk-source-link",
+              "html": "<a href=\"https://www.sebi.gov.in/reports-and-statistics/research/jan-2023/study-analysis-of-profit-and-loss-of-individual-traders-dealing-in-equity-fando-segment_67525.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"risk-source-link\"…",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
             },
             {
               "target": "button[data-lang=\"hi\"]",
               "html": "<button class=\"sebi-lang-btn \" data-lang=\"hi\" aria-pressed=\"false\">हिंदी</button>",
               "summary": "Fix any of the following: Element has insufficient color contrast of 2.59 (foreground color: #99a1b0, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
-            },
-            {
-              "target": ".recommendation-item.flex-col[href$=\"open-demat-popup\"]:nth-child(1) > .recommendation-header.space-btw.flex > .recommendation-stock-wrap.flex-row.flex > .recommendation-stock.flex-col.flex > .align-c…",
-              "html": "<span>BUY</span>",
-              "summary": "Fix any of the following: Element has insufficient color contrast of 4.38 (foreground color: #008745, background color: #ebffe6, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
-            },
-            {
-              "target": ".recommendation-item.flex-col[href$=\"open-demat-popup\"]:nth-child(2) > .recommendation-header.space-btw.flex > .recommendation-stock-wrap.flex-row.flex > .recommendation-stock.flex-col.flex > .align-c…",
-              "html": "<span>BUY</span>",
-              "summary": "Fix any of the following: Element has insufficient color contrast of 4.38 (foreground color: #008745, background color: #ebffe6, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
-            },
-            {
-              "target": ".locked.recommendation-item[href$=\"open-demat-popup\"]:nth-child(3) > .recommendation-header.space-btw.flex > .recommendation-stock-wrap.flex-row.flex > .recommendation-stock.flex-col.flex > .align-cen…",
-              "html": "<span>BUY</span>",
-              "summary": "Fix any of the following: Element has insufficient color contrast of 4.38 (foreground color: #008745, background color: #ebffe6, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
             }
           ]
         },
@@ -647,15 +632,15 @@
           ]
         }
       ],
-      "durationMs": 11431,
+      "durationMs": 13213,
       "summary": {
         "status": "ok",
         "rulesFailed": 2,
-        "elementsAffected": 7,
-        "criticalOrSerious": 7,
+        "elementsAffected": 3,
+        "criticalOrSerious": 3,
         "bySeverity": {
           "critical": 0,
-          "serious": 7,
+          "serious": 3,
           "moderate": 0,
           "minor": 0
         },
@@ -669,7 +654,7 @@
     {
       "slug": "5paisa",
       "requestedUrl": "https://www.5paisa.com/",
-      "scannedAt": "2026-12-07T13:41:02.366Z",
+      "scannedAt": "2026-12-14T19:30:40.471Z",
       "httpStatus": 403,
       "finalUrl": "https://www.5paisa.com/",
       "title": "Access Denied",
@@ -677,7 +662,7 @@
       "accessibilityLink": false,
       "status": "blocked",
       "note": "Page looked like a block or error page (HTTP 403, 7 elements, title \"Access Denied\"). Not ranked.",
-      "durationMs": 4675,
+      "durationMs": 4699,
       "summary": {
         "status": "blocked"
       }
@@ -685,11 +670,11 @@
     {
       "slug": "dhan",
       "requestedUrl": "https://dhan.co/",
-      "scannedAt": "2026-12-07T13:41:05.168Z",
+      "scannedAt": "2026-12-14T19:30:43.706Z",
       "httpStatus": 200,
       "finalUrl": "https://dhan.co/",
       "title": "Dhan - Online Stock Trading and Investing Platform for India",
-      "elementCount": 4962,
+      "elementCount": 4979,
       "accessibilityLink": false,
       "status": "ok",
       "passes": 32,
@@ -705,7 +690,7 @@
             "1.4.3"
           ],
           "level": "AA",
-          "count": 10,
+          "count": 11,
           "examples": [
             {
               "target": "a[href$=\"trading-features/\"] > .mainbtn.lg\\:px-10.butnshadow",
@@ -774,15 +759,15 @@
           ]
         }
       ],
-      "durationMs": 11141,
+      "durationMs": 10177,
       "summary": {
         "status": "ok",
         "rulesFailed": 2,
-        "elementsAffected": 28,
-        "criticalOrSerious": 28,
+        "elementsAffected": 29,
+        "criticalOrSerious": 29,
         "bySeverity": {
           "critical": 0,
-          "serious": 28,
+          "serious": 29,
           "moderate": 0,
           "minor": 0
         },
@@ -795,7 +780,7 @@
     {
       "slug": "paytm-money",
       "requestedUrl": "https://www.paytmmoney.com/",
-      "scannedAt": "2026-12-07T13:41:07.111Z",
+      "scannedAt": "2026-12-14T19:30:45.202Z",
       "httpStatus": 200,
       "finalUrl": "https://www.paytmmoney.com/",
       "title": "Paytm Money - Online Demat Account, Trading, Direct Mutual Funds and NPS",
@@ -825,7 +810,7 @@
           ]
         }
       ],
-      "durationMs": 6903,
+      "durationMs": 8393,
       "summary": {
         "status": "ok",
         "rulesFailed": 1,
@@ -845,11 +830,11 @@
     {
       "slug": "sharekhan",
       "requestedUrl": "https://www.sharekhan.com/",
-      "scannedAt": "2026-12-07T13:41:10.272Z",
+      "scannedAt": "2026-12-14T19:30:53.084Z",
       "httpStatus": 200,
       "finalUrl": "https://www.sharekhan.com/",
       "title": "Mirae Asset Sharekhan – Online Trading & Investment Platform in India",
-      "elementCount": 1382,
+      "elementCount": 1367,
       "accessibilityLink": false,
       "status": "ok",
       "passes": 26,
@@ -903,7 +888,7 @@
             },
             {
               "target": "#slick-slide01 > .banner > .slider_disclaimer > p",
-              "html": "<p>Mutual Fund investments are subject to market risk. Read all the scheme related documents carefully before investing. For detailed Mutual Fund disclaimer, visit www.sharekhan.com</p>",
+              "html": "<p>",
               "summary": "Fix any of the following: Element has insufficient color contrast of 2.19 (foreground color: #a2aab8, background color: #f7f8f9, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1"
             }
           ]
@@ -942,16 +927,11 @@
             "2.5.3"
           ],
           "level": "A",
-          "count": 2,
+          "count": 1,
           "examples": [
             {
               "target": ".loginTrade",
               "html": "<a class=\"loginTrade\" role=\"menuitem\" href=\"https://newtrade.sharekhan.com/skweb/login/\" aria-label=\"Login or Trade\">LOGIN / TRADE</a>",
-              "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
-            },
-            {
-              "target": "#slick-slide01 > .banner > .justify-content-center.row.d-flex > .flex_wrap.col-md-8.order-md-1 > div:nth-child(3) > .slider_btn.mt-4.me-2",
-              "html": "<a href=\"https://newtrade.sharekhan.com/skweb/mutualfund/nfo/currentNFO\" class=\"btn btn-orange-solid w-100 me-2 mt-4 slider_btn\" onclick=\"GAforScamalertbanner(\"banner\", \"how_to_identify_and_avoid_scams?\");\" aria-label=\"Apply Now for Mirae A…",
               "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
             }
           ]
@@ -986,15 +966,15 @@
           ]
         }
       ],
-      "durationMs": 11890,
+      "durationMs": 12473,
       "summary": {
         "status": "ok",
         "rulesFailed": 5,
-        "elementsAffected": 12,
-        "criticalOrSerious": 12,
+        "elementsAffected": 11,
+        "criticalOrSerious": 11,
         "bySeverity": {
           "critical": 3,
-          "serious": 9,
+          "serious": 8,
           "moderate": 0,
           "minor": 0
         },
@@ -1009,10 +989,10 @@
     {
       "slug": "nse",
       "requestedUrl": "https://www.nseindia.com/",
-      "scannedAt": "2026-12-07T13:41:19.204Z",
+      "scannedAt": "2026-12-14T19:30:58.775Z",
       "status": "error",
       "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.nseindia.com/ Call log: - navigating to \"https://www.nseindia.com/\", waiting until \"domcontentloaded\"",
-      "durationMs": 40,
+      "durationMs": 53,
       "summary": {
         "status": "error"
       }
@@ -1020,7 +1000,7 @@
     {
       "slug": "bse",
       "requestedUrl": "https://www.bseindia.com/",
-      "scannedAt": "2026-12-07T13:41:16.377Z",
+      "scannedAt": "2026-12-14T19:30:53.935Z",
       "httpStatus": 403,
       "finalUrl": "https://www.bseindia.com/",
       "title": "Access Denied",
@@ -1028,7 +1008,7 @@
       "accessibilityLink": false,
       "status": "blocked",
       "note": "Page looked like a block or error page (HTTP 403, 7 elements, title \"Access Denied\"). Not ranked.",
-      "durationMs": 4602,
+      "durationMs": 4712,
       "summary": {
         "status": "blocked"
       }
@@ -1036,7 +1016,7 @@
     {
       "slug": "mcx",
       "requestedUrl": "https://www.mcxindia.com/",
-      "scannedAt": "2026-12-07T13:41:19.287Z",
+      "scannedAt": "2026-12-14T19:30:58.678Z",
       "httpStatus": 403,
       "finalUrl": "https://www.mcxindia.com/",
       "title": "Access Denied",
@@ -1044,7 +1024,7 @@
       "accessibilityLink": false,
       "status": "blocked",
       "note": "Page looked like a block or error page (HTTP 403, 7 elements, title \"Access Denied\"). Not ranked.",
-      "durationMs": 4598,
+      "durationMs": 4605,
       "summary": {
         "status": "blocked"
       }
@@ -1052,10 +1032,10 @@
     {
       "slug": "nsdl",
       "requestedUrl": "https://www.nsdl.co.in/",
-      "scannedAt": "2026-12-07T13:41:27.942Z",
+      "scannedAt": "2026-12-14T19:31:04.625Z",
       "status": "error",
       "note": "page.goto: net::ERR_CERT_DATE_INVALID at https://www.nsdl.co.in/ Call log: - navigating to \"https://www.nsdl.co.in/\", waiting until \"domcontentloaded\"",
-      "durationMs": 489,
+      "durationMs": 523,
       "summary": {
         "status": "error"
       }
@@ -1063,7 +1043,7 @@
     {
       "slug": "cdsl",
       "requestedUrl": "https://www.cdslindia.com/",
-      "scannedAt": "2026-12-07T13:41:22.203Z",
+      "scannedAt": "2026-12-14T19:31:03.315Z",
       "httpStatus": 403,
       "finalUrl": "https://www.cdslindia.com/",
       "title": "Attention Required! | Cloudflare",
@@ -1071,7 +1051,7 @@
       "accessibilityLink": false,
       "status": "blocked",
       "note": "Page looked like a block or error page (HTTP 403, 47 elements, title \"Attention Required! | Cloudflare\"). Not ranked.",
-      "durationMs": 6547,
+      "durationMs": 6456,
       "summary": {
         "status": "blocked"
       }
@@ -1079,11 +1059,11 @@
     {
       "slug": "sbi-mf",
       "requestedUrl": "https://www.sbimf.com/",
-      "scannedAt": "2026-12-07T13:41:23.932Z",
+      "scannedAt": "2026-12-14T19:31:05.182Z",
       "httpStatus": 200,
       "finalUrl": "https://www.sbimf.com/",
       "title": "SBI Mutual Fund - Mutual Fund India, Mutual Funds Investment Online",
-      "elementCount": 1270,
+      "elementCount": 1281,
       "accessibilityLink": false,
       "status": "ok",
       "passes": 25,
@@ -1099,7 +1079,7 @@
             "4.1.2"
           ],
           "level": "A",
-          "count": 7,
+          "count": 8,
           "examples": [
             {
               "target": ".owl-dot[role=\"button\"]:nth-child(1)",
@@ -1138,7 +1118,7 @@
             "1.4.3"
           ],
           "level": "AA",
-          "count": 14,
+          "count": 12,
           "examples": [
             {
               "target": ".secondary-button",
@@ -1151,19 +1131,19 @@
               "summary": "Fix any of the following: Element has insufficient color contrast of 3.99 (foreground color: #ffffff, background color: #0081e4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
             },
             {
-              "target": ".active.owl-item > .item > .banner-item.home_topwrap_cont.flex-wrap > .gap-2.banner-btn-content.d-flex > .kycBannerBtn.primary-button[target=\"_blank\"]:nth-child(1)",
-              "html": "<a class=\"primary-button kycBannerBtn\" style=\"background-color:rgba(255, 255, 255, 1); color:rgba(0, 129, 228, 1) !important\" href=\"https://www.sbimf.com/docs/default-source/mailers_doc/dont-let-your-money-go-unclaimed.pdf\" target=\"_blank\">…",
-              "summary": "Fix any of the following: Element has insufficient color contrast of 3.99 (foreground color: #0081e4, background color: #ffffff, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1"
-            },
-            {
-              "target": ".active.owl-item > .item > .banner-item.home_topwrap_cont.flex-wrap > .gap-2.banner-btn-content.d-flex > .kycBannerBtn.primary-button[target=\"_blank\"]:nth-child(2)",
-              "html": "<a class=\"primary-button kycBannerBtn\" style=\"background-color:rgba(255, 255, 255, 1); color:rgba(0, 129, 228, 1) !important\" href=\"https://app.mfcentral.com/links/inactive-folios\" target=\"_blank\">Retrieve Now</a>",
-              "summary": "Fix any of the following: Element has insufficient color contrast of 3.99 (foreground color: #0081e4, background color: #ffffff, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1"
-            },
-            {
               "target": ".market-detail-link",
               "html": "<a class=\"market-detail-link\" href=\"/cio-desk\">Market Views <img src=\"/Content/Images/arrow_forward.svg\" alt=\"arrow_forward\"></a>",
               "summary": "Fix any of the following: Element has insufficient color contrast of 3.99 (foreground color: #0081e4, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".MonthlyMarketDetail > .glance-datetime > li:nth-child(1)",
+              "html": "<li>12:26 mins</li>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.92 (foreground color: #979797, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": ".MonthlyMarketDetail > .glance-datetime > li:nth-child(2)",
+              "html": "<li>Oct 2026</li>",
+              "summary": "Fix any of the following: Element has insufficient color contrast of 2.92 (foreground color: #979797, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
             }
           ]
         },
@@ -1294,15 +1274,15 @@
           ]
         }
       ],
-      "durationMs": 18724,
+      "durationMs": 18596,
       "summary": {
         "status": "ok",
         "rulesFailed": 7,
-        "elementsAffected": 39,
-        "criticalOrSerious": 39,
+        "elementsAffected": 38,
+        "criticalOrSerious": 38,
         "bySeverity": {
-          "critical": 11,
-          "serious": 28,
+          "critical": 12,
+          "serious": 26,
           "moderate": 0,
           "minor": 0
         },
@@ -1317,7 +1297,7 @@
     {
       "slug": "icici-pru-mf",
       "requestedUrl": "https://www.icicipruamc.com/",
-      "scannedAt": "2026-12-07T13:41:28.474Z",
+      "scannedAt": "2026-12-14T19:31:05.594Z",
       "httpStatus": 200,
       "finalUrl": "https://www.icicipruamc.com/",
       "title": "Mutual Funds - Invest in Mutual Funds Online | ICICI Prudential MF",
@@ -1340,7 +1320,7 @@
           "count": 7,
           "examples": [
             {
-              "target": ".slick-slide[data-index=\"2\"][aria-hidden=\"true\"]",
+              "target": "div[aria-label=\"Quick Links\"] > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-slide[data-index=\"2\"][aria-hidden=\"true\"]",
               "html": "<div data-index=\"2\" class=\"slick-slide\" tabindex=\"-1\" aria-hidden=\"true\" style=\"outline: none; width: 190px;\">",
               "summary": "Fix all of the following: Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
             },
@@ -1453,7 +1433,7 @@
           ]
         }
       ],
-      "durationMs": 21063,
+      "durationMs": 26596,
       "summary": {
         "status": "ok",
         "rulesFailed": 5,
@@ -1476,7 +1456,7 @@
     {
       "slug": "hdfc-mf",
       "requestedUrl": "https://www.hdfcfund.com/",
-      "scannedAt": "2026-12-07T13:41:28.788Z",
+      "scannedAt": "2026-12-14T19:31:09.806Z",
       "httpStatus": 403,
       "finalUrl": "https://www.hdfcfund.com/",
       "title": "Access Denied",
@@ -1484,7 +1464,7 @@
       "accessibilityLink": false,
       "status": "blocked",
       "note": "Page looked like a block or error page (HTTP 403, 7 elements, title \"Access Denied\"). Not ranked.",
-      "durationMs": 4621,
+      "durationMs": 4713,
       "summary": {
         "status": "blocked"
       }
@@ -1492,11 +1472,11 @@
     {
       "slug": "nippon-india-mf",
       "requestedUrl": "https://mf.nipponindiaim.com/",
-      "scannedAt": "2026-12-07T13:41:33.450Z",
+      "scannedAt": "2026-12-14T19:31:14.553Z",
       "httpStatus": 200,
       "finalUrl": "https://mf.nipponindiaim.com/",
       "title": "Mutual Funds - Buy & Invest in Mutual Fund Online | Nippon India Mutual Fund",
-      "elementCount": 1540,
+      "elementCount": 1539,
       "accessibilityLink": false,
       "status": "ok",
       "passes": 25,
@@ -1556,7 +1536,7 @@
             "4.1.2"
           ],
           "level": "A",
-          "count": 11,
+          "count": 7,
           "examples": [
             {
               "target": "#divBanner > .active.item > a[target=\"_blank\"]:nth-child(1)",
@@ -1564,23 +1544,23 @@
               "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
             },
             {
-              "target": ".active.item.left > .row > .col-md-12 > div > .col-md-6 > .pull-right.col-md-4 > .left[href$=\"#carousel-Insight-2\"][data-slide=\"prev\"]",
+              "target": ".active.item > .row > .col-md-12 > div > .col-md-6 > .pull-right.col-md-4 > .left[href$=\"#carousel-Insight-2\"][data-slide=\"prev\"]",
               "html": "<a class=\"left carousel-control\" role=\"button\" href=\"#carousel-Insight-2\" data-slide=\"prev\"> <i class=\"fa fa-angle-left\"></i></a>",
               "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
             },
             {
-              "target": ".active.item.left > .row > .col-md-12 > div > .col-md-6 > .pull-right.col-md-4 > .right[href$=\"#carousel-Insight-2\"][data-slide=\"next\"]",
+              "target": ".active.item > .row > .col-md-12 > div > .col-md-6 > .pull-right.col-md-4 > .right[href$=\"#carousel-Insight-2\"][data-slide=\"next\"]",
               "html": "<a class=\"right carousel-control\" role=\"button\" href=\"#carousel-Insight-2\" data-slide=\"next\"> <i class=\"fa fa-angle-right\"></i></a>",
               "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
             },
             {
-              "target": ".next.item.left > .row > .col-md-12 > div > .col-md-6 > .pull-right.col-md-4 > .left[href$=\"#carousel-Insight-2\"][data-slide=\"prev\"]",
-              "html": "<a class=\"left carousel-control\" role=\"button\" href=\"#carousel-Insight-2\" data-slide=\"prev\"> <i class=\"fa fa-angle-left\"></i></a>",
+              "target": ".left[href$=\"#carousel-Insight-3\"][data-slide=\"prev\"]",
+              "html": "<a class=\"left carousel-control\" role=\"button\" href=\"#carousel-Insight-3\" data-slide=\"prev\"> <i class=\"fa fa-angle-left\"></i> </a>",
               "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
             },
             {
-              "target": ".next.item.left > .row > .col-md-12 > div > .col-md-6 > .pull-right.col-md-4 > .right[href$=\"#carousel-Insight-2\"][data-slide=\"next\"]",
-              "html": "<a class=\"right carousel-control\" role=\"button\" href=\"#carousel-Insight-2\" data-slide=\"next\"> <i class=\"fa fa-angle-right\"></i></a>",
+              "target": ".right[href$=\"#carousel-Insight-3\"][data-slide=\"next\"]",
+              "html": "<a class=\"right carousel-control\" role=\"button\" href=\"#carousel-Insight-3\" data-slide=\"next\"> <i class=\"fa fa-angle-right\"></i> </a>",
               "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
             }
           ]
@@ -1605,15 +1585,15 @@
           ]
         }
       ],
-      "durationMs": 9384,
+      "durationMs": 9823,
       "summary": {
         "status": "ok",
         "rulesFailed": 4,
-        "elementsAffected": 15,
-        "criticalOrSerious": 14,
+        "elementsAffected": 11,
+        "criticalOrSerious": 10,
         "bySeverity": {
           "critical": 1,
-          "serious": 13,
+          "serious": 9,
           "moderate": 1,
           "minor": 0
         },
@@ -1628,11 +1608,11 @@
     {
       "slug": "kotak-mf",
       "requestedUrl": "https://www.kotakmf.com/",
-      "scannedAt": "2026-12-07T13:41:42.713Z",
+      "scannedAt": "2026-12-14T19:31:23.815Z",
       "httpStatus": 200,
       "finalUrl": "https://www.kotakmf.com/",
       "title": "Mutual Funds: Invest Online with Kotak Mutual Fund",
-      "elementCount": 1482,
+      "elementCount": 1475,
       "accessibilityLink": false,
       "status": "ok",
       "passes": 32,
@@ -1671,7 +1651,7 @@
           "examples": [
             {
               "target": "#learn-mf-tab-0",
-              "html": "<button _ngcontent-kotakkkk-c162=\"\" role=\"tab\" color=\"light\" type=\"button\" class=\"kmf-horz-scroller-item font-16\" id=\"learn-mf-tab-0\" data-selected=\"true\" aria-selected=\"true\" aria-controls=\"learn-mf-tabpanel\">For Beginners</button>",
+              "html": "<button _ngcontent-kotakkkk-c163=\"\" role=\"tab\" color=\"light\" type=\"button\" class=\"kmf-horz-scroller-item font-16\" id=\"learn-mf-tab-0\" data-selected=\"true\" aria-selected=\"true\" aria-controls=\"learn-mf-tabpanel\">For Beginners</button>",
               "summary": "Fix any of the following: Element has insufficient color contrast of 4.09 (foreground color: #ed3338, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
             }
           ]
@@ -1700,7 +1680,7 @@
             },
             {
               "target": "#quick_landing2",
-              "html": "<a _ngcontent-kotakkkk-c162=\"\" class=\"kmf-card add-innerpadding add-radius d-flex align-items-center flex-lg-column align-items-lg-start add-start-margin cursor-pointer kmf-custom-slider-item sm-1-5 md-3 lg-6\" rel=\"null\" id=\"quick_landing2\"…",
+              "html": "<a _ngcontent-kotakkkk-c163=\"\" class=\"kmf-card add-innerpadding add-radius d-flex align-items-center flex-lg-column align-items-lg-start add-start-margin cursor-pointer kmf-custom-slider-item sm-1-5 md-3 lg-6\" rel=\"null\" id=\"quick_landing2\"…",
               "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
             },
             {
@@ -1729,7 +1709,7 @@
           "examples": [
             {
               "target": ".link",
-              "html": "<a _ngcontent-kotakkkk-c162=\"\" class=\"link\" href=\"/sip\">Systematic Investment Plan (SIP)</a>",
+              "html": "<a _ngcontent-kotakkkk-c163=\"\" class=\"link\" href=\"/sip\">Systematic Investment Plan (SIP)</a>",
               "summary": "Fix any of the following: The link has insufficient color contrast of 1.12:1 with the surrounding text. (Minimum contrast is 3:1, link text: #0059c7, surrounding text: #666666) The link has no styling (such as underline) to distinguish it from the surrounding text"
             }
           ]
@@ -1765,7 +1745,7 @@
           ]
         }
       ],
-      "durationMs": 21581,
+      "durationMs": 21398,
       "summary": {
         "status": "ok",
         "rulesFailed": 5,
@@ -1789,14 +1769,14 @@
     {
       "slug": "axis-mf",
       "requestedUrl": "https://www.axismf.com/",
-      "scannedAt": "2026-12-07T13:41:42.875Z",
+      "scannedAt": "2026-12-14T19:31:24.417Z",
       "httpStatus": 200,
       "finalUrl": "https://www.axismf.com/",
       "title": "Mutual Funds: Invest in Mutual Funds Online | Axis Mutual Fund",
-      "elementCount": 2948,
+      "elementCount": 2525,
       "accessibilityLink": false,
       "status": "ok",
-      "passes": 27,
+      "passes": 28,
       "incomplete": 0,
       "violations": [
         {
@@ -1809,21 +1789,16 @@
             "1.4.3"
           ],
           "level": "AA",
-          "count": 3,
+          "count": 2,
           "examples": [
             {
-              "target": ".ticker-item:nth-child(1) > .card-header-holder[target=\"_blank\"][rel=\"noopener noreferrer\"] > .change.green",
-              "html": "<span class=\"change green\">3Y<!-- --> : <!-- -->13.46<!-- --> %</span>",
-              "summary": "Fix any of the following: Element has insufficient color contrast of 2.55 (foreground color: #3bb865, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
-            },
-            {
-              "target": ".card-header-holder:nth-child(1) > .trending-fund-item > .return-values",
-              "html": "<span class=\"return-values\">3Y<!-- --> - <!-- -->34.43%<img fetchpriority=\"low\" class=\"uparrow_svg\" src=\"/assets/uparrow_icon_green.svg\" height=\"5px\" width=\"10px\" alt=\"uparrow\"></span>",
+              "target": "li:nth-child(1) > .card-header-holder > .trending-fund-item > .return-values",
+              "html": "<span class=\"return-values\">SI<!-- --> - <!-- -->25.73%<img fetchpriority=\"low\" class=\"uparrow_svg\" src=\"/assets/uparrow_icon_green.svg\" height=\"5px\" width=\"10px\" alt=\"uparrow\"></span>",
               "summary": "Fix any of the following: Element has insufficient color contrast of 2.55 (foreground color: #3bb865, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
             },
             {
-              "target": ".card-header-holder:nth-child(2) > .trending-fund-item > .return-values",
-              "html": "<span class=\"return-values\">3Y<!-- --> - <!-- -->17.91%<img fetchpriority=\"low\" class=\"uparrow_svg\" src=\"/assets/uparrow_icon_green.svg\" height=\"5px\" width=\"10px\" alt=\"uparrow\"></span>",
+              "target": "li:nth-child(2) > .card-header-holder > .trending-fund-item > .return-values",
+              "html": "<span class=\"return-values\">3Y<!-- --> - <!-- -->18.66%<img fetchpriority=\"low\" class=\"uparrow_svg\" src=\"/assets/uparrow_icon_green.svg\" height=\"5px\" width=\"10px\" alt=\"uparrow\"></span>",
               "summary": "Fix any of the following: Element has insufficient color contrast of 2.55 (foreground color: #3bb865, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
             }
           ]
@@ -1838,13 +1813,8 @@
             "2.5.3"
           ],
           "level": "A",
-          "count": 5,
+          "count": 4,
           "examples": [
-            {
-              "target": ".ticker-item:nth-child(1) > .card-header-holder[target=\"_blank\"][rel=\"noopener noreferrer\"]",
-              "html": "<a href=\"/mutual-funds/hybrid-balance-funds/axis-multi-asset-allocation-fund/tp-dg/direct\" target=\"_blank\" aria-label=\"Axis Multi Asset Allocation Fund\" class=\"card-header-holder\" rel=\"noopener noreferrer\">",
-              "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
-            },
             {
               "target": ".tab-body > .firstfold-new-homepage > .quick-links-bar > .quickpay-slider-outer > .quickpay-slider-inner > .quickpay-items-wrapper > .quickpay-card[aria-label=\"Go to campaign/house of index\"][href=\"/c…",
               "html": "<a href=\"/campaign/house-of-index\" aria-label=\"Go to campaign/house of index\" class=\"quickpay-card\"><img fetchpriority=\"low\" src=\"https://www.axismf.com/1/2/2389/PassiveSolutions.svg\" alt=\"icon\" class=\"card-icon\"><span class=\"card-text\">Exp…",
@@ -1856,12 +1826,12 @@
               "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
             },
             {
-              "target": ".trending-funds-section > .card-header-holder:nth-child(1)",
+              "target": "li:nth-child(1) > .card-header-holder",
               "html": "<a href=\"/mutual-funds/fof-domestic/axis-silver-fund-of-fund/sv-dg/direct\" aria-label=\"Go to mutual funds/fof domestic/axis silver fund of fund/sv dg/direct\" class=\"card-header-holder\" style=\"text-decoration:none;color:inherit\">",
               "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
             },
             {
-              "target": ".card-header-holder:nth-child(2)",
+              "target": "li:nth-child(2) > .card-header-holder",
               "html": "<a href=\"/mutual-funds/equity-funds/axis-innovation-fund/ss-dg/direct\" aria-label=\"Go to mutual funds/equity funds/axis innovation fund/ss dg/direct\" class=\"card-header-holder\" style=\"text-decoration:none;color:inherit\">",
               "summary": "Fix any of the following: Text inside the element is not included in the accessible name"
             }
@@ -1907,15 +1877,15 @@
           ]
         }
       ],
-      "durationMs": 10116,
+      "durationMs": 11593,
       "summary": {
         "status": "ok",
         "rulesFailed": 4,
-        "elementsAffected": 10,
-        "criticalOrSerious": 9,
+        "elementsAffected": 8,
+        "criticalOrSerious": 7,
         "bySeverity": {
           "critical": 0,
-          "serious": 9,
+          "serious": 7,
           "moderate": 1,
           "minor": 0
         },
@@ -1931,35 +1901,16 @@
     {
       "slug": "absl-mf",
       "requestedUrl": "https://mutualfund.adityabirlacapital.com/",
-      "scannedAt": "2026-12-07T13:41:49.583Z",
+      "scannedAt": "2026-12-14T19:31:32.233Z",
       "httpStatus": 200,
       "finalUrl": "https://mutualfund.adityabirlacapital.com/",
       "title": "Invest in Mutual Fund Plans Online | Aditya Birla Sun Life Mutual Fund",
-      "elementCount": 7435,
+      "elementCount": 7432,
       "accessibilityLink": false,
       "status": "ok",
       "passes": 28,
       "incomplete": 3,
       "violations": [
-        {
-          "id": "aria-hidden-focus",
-          "impact": "serious",
-          "help": "ARIA hidden element must not be focusable or contain focusable elements",
-          "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
-          "criteria": [
-            "4.1.2"
-          ],
-          "level": "A",
-          "count": 1,
-          "examples": [
-            {
-              "target": "#readArticle-carousel-0 > .slick-list.draggable > .slick-track > .read-box.container-box[data-slick-index=\"3\"]",
-              "html": "<div class=\"read-box container-box slick-slide\" onclick=\"window.location.href='https://mutualfund.adityabirlacapital.com/blog/balanced-advantage-fund-vs-dynamic-asset-allocation'\" style=\"cursor: pointer; width: 350px;\" data-slick-index=\"3\" …",
-              "summary": "Fix all of the following: Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
-            }
-          ]
-        },
         {
           "id": "aria-valid-attr-value",
           "impact": "critical",
@@ -2021,8 +1972,8 @@
           "count": 67,
           "examples": [
             {
-              "target": ".mob_brand_log > img",
-              "html": "<img src=\"/-/media/192x65.png?extension=webp&amp;extension=webp\">",
+              "target": ".mob_brand_log > img[src=\"/-/media/192x65.png\"]",
+              "html": "<img src=\"/-/media/192x65.png\">",
               "summary": "Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
             },
             {
@@ -2086,7 +2037,7 @@
           "examples": [
             {
               "target": ".mob_brand_log",
-              "html": "<a href=\"https://mutualfund.adityabirlacapital.com/\" class=\"mob_brand_log\"><img src=\"/-/media/192x65.png?extension=webp&amp;extension=webp\"></a>",
+              "html": "<a href=\"https://mutualfund.adityabirlacapital.com/\" class=\"mob_brand_log\"><img src=\"/-/media/192x65.png\"></a>",
               "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
             },
             {
@@ -2100,8 +2051,8 @@
               "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
             },
             {
-              "target": ".slick-current.slick-active[data-slick-index=\"2\"] > .links",
-              "html": "<a href=\"https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/market-update/public-notice_abslamc-1.pdf\" class=\"links\" tabindex=\"0\">",
+              "target": ".rich.slick-current.slick-active > .email-head > a[href$=\"#invplanstartplanning\"]",
+              "html": "<a href=\"#invplanstartplanning\" tabindex=\"0\"> <img alt=\"\" src=\"/-/media/BSL/Images/HomePageNew/Banner/Investment-Planner_HP-Banner\"> </a>",
               "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
             },
             {
@@ -2155,15 +2106,15 @@
           ]
         }
       ],
-      "durationMs": 20690,
+      "durationMs": 30946,
       "summary": {
         "status": "ok",
-        "rulesFailed": 8,
-        "elementsAffected": 93,
-        "criticalOrSerious": 92,
+        "rulesFailed": 7,
+        "elementsAffected": 92,
+        "criticalOrSerious": 91,
         "bySeverity": {
           "critical": 73,
-          "serious": 19,
+          "serious": 18,
           "moderate": 1,
           "minor": 0
         },
@@ -2179,11 +2130,11 @@
     {
       "slug": "uti-mf",
       "requestedUrl": "https://www.utimf.com/",
-      "scannedAt": "2026-12-07T13:41:53.035Z",
+      "scannedAt": "2026-12-14T19:31:36.082Z",
       "httpStatus": 200,
       "finalUrl": "https://www.utimf.com/",
       "title": "Invest in Mutual Funds - Mutual Funds Investment Online - UTI Mutual Fund",
-      "elementCount": 942,
+      "elementCount": 944,
       "accessibilityLink": false,
       "status": "ok",
       "passes": 32,
@@ -2290,7 +2241,7 @@
           ]
         }
       ],
-      "durationMs": 14725,
+      "durationMs": 9819,
       "summary": {
         "status": "ok",
         "rulesFailed": 5,
@@ -2314,11 +2265,11 @@
     {
       "slug": "mirae-asset-mf",
       "requestedUrl": "https://www.miraeassetmf.co.in/",
-      "scannedAt": "2026-12-07T13:42:04.364Z",
+      "scannedAt": "2026-12-14T19:31:45.301Z",
       "httpStatus": 200,
       "finalUrl": "https://www.miraeassetmf.co.in/",
       "title": "A Mutual Fund for Every Investor | Mirae Asset",
-      "elementCount": 2103,
+      "elementCount": 2077,
       "accessibilityLink": false,
       "status": "ok",
       "passes": 38,
@@ -2500,23 +2451,8 @@
             "4.1.2"
           ],
           "level": "A",
-          "count": 8,
+          "count": 5,
           "examples": [
-            {
-              "target": "#homebanner9",
-              "html": "<a href=\"/about-us\" target=\"_blank\" id=\"homebanner9\" class=\"banner9\" tabindex=\"-1\">",
-              "summary": "Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
-            },
-            {
-              "target": "#homebanner10",
-              "html": "<a href=\"https://wa.me/918879444000?text=Hi\" target=\"_blank\" id=\"homebanner10\" class=\"banner10\" tabindex=\"-1\">",
-              "summary": "Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
-            },
-            {
-              "target": "#homebanner12",
-              "html": "<a href=\"/campaigns/exchange-traded-funds\" target=\"_blank\" id=\"homebanner12\" class=\"banner12\" tabindex=\"-1\">",
-              "summary": "Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
-            },
             {
               "target": "#homebanner13",
               "html": "<a href=\"/sapna-in-progress\" target=\"_blank\" id=\"homebanner13\" class=\"banner13\" tabindex=\"-1\">",
@@ -2526,6 +2462,21 @@
               "target": "#homebanner14",
               "html": "<a href=\"/campaigns/women-and-investing\" target=\"_blank\" id=\"homebanner14\" class=\"banner14\" tabindex=\"-1\">",
               "summary": "Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            },
+            {
+              "target": ".text-right > .closeIcon[href=\"javascript:void(0)\"]",
+              "html": "<a class=\"closeIcon\" href=\"javascript:void(0)\" id=\"cookie\"><span aria-hidden=\"true\">x</span> </a>",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            },
+            {
+              "target": ".btnloadSec > .closeIcon[href=\"javascript:void(0)\"]",
+              "html": "<a class=\"closeIcon\" href=\"javascript:void(0)\" id=\"cookie\"></a>",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+            },
+            {
+              "target": ".pop-close",
+              "html": "<a href=\"mutual-fund-scheme/fund-of-funds/mirae-asset-msci-india-capital-markets-select-etf-fof\" target=\"_blank\" class=\"pop-close\">",
+              "summary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
             }
           ]
         },
@@ -2588,15 +2539,15 @@
           ]
         }
       ],
-      "durationMs": 11180,
+      "durationMs": 10450,
       "summary": {
         "status": "ok",
         "rulesFailed": 8,
-        "elementsAffected": 57,
-        "criticalOrSerious": 57,
+        "elementsAffected": 54,
+        "criticalOrSerious": 54,
         "bySeverity": {
           "critical": 7,
-          "serious": 50,
+          "serious": 47,
           "moderate": 0,
           "minor": 0
         },
@@ -2611,7 +2562,7 @@
     {
       "slug": "ppfas-mf",
       "requestedUrl": "https://amc.ppfas.com/",
-      "scannedAt": "2026-12-07T13:42:07.822Z",
+      "scannedAt": "2026-12-14T19:31:45.948Z",
       "httpStatus": 200,
       "finalUrl": "https://amc.ppfas.com/",
       "title": "PPFAS Mutual Fund - Invest in Mutual Funds | Start SIP Online",
@@ -2783,7 +2734,7 @@
           ]
         }
       ],
-      "durationMs": 10247,
+      "durationMs": 10507,
       "summary": {
         "status": "ok",
         "rulesFailed": 5,
@@ -2807,7 +2758,7 @@
     {
       "slug": "cams",
       "requestedUrl": "https://www.camsonline.com/",
-      "scannedAt": "2026-12-07T13:42:10.353Z",
+      "scannedAt": "2026-12-14T19:31:55.797Z",
       "httpStatus": 200,
       "finalUrl": "https://www.camsonline.com/",
       "title": "Mutual Funds India Hub for Investors & Distributors | CAMS Online",
@@ -2830,7 +2781,7 @@
           "count": 13,
           "examples": [
             {
-              "target": "#swiper-wrapper-59705f7715aeaf9a > .swiper-slide-next[aria-label=\"2 / 2\"][data-swiper-slide-index=\"1\"]",
+              "target": "#swiper-wrapper-2c683e389ea83901 > .swiper-slide-next[aria-label=\"2 / 2\"][data-swiper-slide-index=\"1\"]",
               "html": "<div data-swiper-slide-index=\"1\" class=\"inner_slide swiper-slide ng-star-inserted swiper-slide-next\" style=\"width: 404px;\" aria-hidden=\"true\" role=\"group\" aria-label=\"2 / 2\">",
               "summary": "Fix all of the following: Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
             },
@@ -2954,7 +2905,7 @@
           ]
         }
       ],
-      "durationMs": 13010,
+      "durationMs": 12733,
       "summary": {
         "status": "ok",
         "rulesFailed": 4,
@@ -2976,7 +2927,7 @@
     {
       "slug": "kfintech",
       "requestedUrl": "https://www.kfintech.com/",
-      "scannedAt": "2026-12-07T13:42:15.631Z",
+      "scannedAt": "2026-12-14T19:31:56.497Z",
       "httpStatus": 403,
       "finalUrl": "https://www.kfintech.com/",
       "title": "403 Forbidden",
@@ -2984,7 +2935,7 @@
       "accessibilityLink": false,
       "status": "blocked",
       "note": "Page looked like a block or error page (HTTP 403, 6 elements, title \"403 Forbidden\"). Not ranked.",
-      "durationMs": 5284,
+      "durationMs": 5324,
       "summary": {
         "status": "blocked"
       }
